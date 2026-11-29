@@ -14,6 +14,81 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 13 (2026-11-29): CURSOR
+  // ========================================================
+  {
+    "id": "cursor",
+    "week": 3,
+    "day": 13,
+    "releaseDate": "2026-11-29",
+    "name": "Cursor",
+    "category": "AI-Native Developer Environment",
+    "badgeColor": "bg-blue-100 text-blue-800 border-blue-300",
+    "iconColor": "text-blue-600",
+    "tagline": "An AI-first fork of VS Code engineered for native codebase indexing, sub-50ms context retrieval, and autonomous multi-file edits.",
+    "heroMetric": "$100M+ ARR run-rate, 1M+ active developers, 4x faster pull request completion rate.",
+    "whatIsTheProduct": {
+      "summary": "Cursor is an AI-native code editor built on a custom fork of Visual Studio Code. By integrating local semantic codebase vector embeddings with frontier LLMs, it transforms traditional static editing into an agentic software engineering experience. It enables developers to query entire repositories, orchestrate multi-file code refactors, and auto-complete logic inline without breaking flow state.",
+      "coreSurfaces": [
+        {
+          "name": "Inline Edit (Cmd+K)",
+          "detail": "Targeted context-aware code generation and refactoring right at the editor cursor without switching windows."
+        },
+        {
+          "name": "Cursor Chat & Context Retrieval (Cmd+L / @-Mentions)",
+          "detail": "Side-panel conversation engine powered by semantic vector search across local repositories, documentation, and Git commits using `@Files`, `@Codebase`, and `@Docs` tags."
+        },
+        {
+          "name": "Composer Agent (Cmd+I)",
+          "detail": "Multi-file autonomous generation surface that plans, reads, edits, and creates files across complex codebases simultaneously based on high-level natural language prompts."
+        },
+        {
+          "name": "Predictive Tab Autocomplete",
+          "detail": "Sub-50ms speculative decoding model that predicts multi-line edits and cursor movements based on recent user behavior and diff context."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Global tech hubs (United States, Western Europe, India, Japan, Brazil).",
+      "motivation": "Dramatically accelerating software shipping speed, eliminating tedious boilerplate, and reducing cognitive load when navigating monolithic codebases.",
+      "ageDistribution": "Software engineers, technical architects, and product builders aged 20–45.",
+      "retentionBenchmark": ">70% 12-month developer retention and >140% Net Revenue Retention (NRR) driven by bottom-up engineering team adoption."
+    },
+    "personas": [
+      {
+        "name": "Leo (28, San Francisco) — 'The Speed-Demon Tech Lead'",
+        "archetype": "Senior Full-Stack Engineer / Technical Co-founder",
+        "goal": "Rapidly ship production features across complex microservices without context-switching to browser documentation.",
+        "painPoint": "Time lost manually writing boilerplate types, updating matching test suites, and searching through legacy files for integration points.",
+        "jtbd": "When I am building a complex end-to-end feature, orchestrate the multi-file changes instantly so I can focus purely on architectural and business logic.",
+        "behavior": "Uses Cursor 6+ hours per day; relies heavily on Composer (`Cmd+I`) for structural changes and `Cmd+K` for inline edge-case handling."
+      },
+      {
+        "name": "Maya (35, London) — 'The Pragmatic CTO'",
+        "archetype": "VP of Engineering",
+        "goal": "Maximize engineering team velocity while enforcing security, privacy, and code quality standards.",
+        "painPoint": "High onboarding latency for new engineers joining massive, undocumented codebases alongside enterprise security risks from AI tool data leaks.",
+        "jtbd": "When onboarding developers or modernizing legacy infrastructure, provide an intelligent assistant that understands our codebase implicitly while keeping data zero-retention compliant.",
+        "behavior": "Manages enterprise seat allocation, enforces Privacy Mode settings, and monitors team-wide PR cycle time improvements."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "The Native Fork vs. Extension Moat",
+        "insight": "By forking VS Code rather than building a standard extension, Cursor controls the underlying editor render loop. This enables deep custom UI elements, sub-50ms autocomplete latency, speculative cursor prediction, and continuous background vector indexing that standard extensions cannot achieve."
+      },
+      {
+        "title": "Compute Arbitrage & Dynamic Model Routing",
+        "insight": "Cursor decouples the editor UI from model providers by dynamically routing prompts between Claude 3.5 Sonnet, GPT-4o, and proprietary fine-tuned local models. This creates a margin buffer where heavy power users are cross-subsidized by standard users under flat monthly subscription tiers."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "Autonomous CI/CD Self-Healing Pull Request Agent: Extend Cursor beyond local editing into an automated cloud agent that intercepts failed GitHub actions and CI/CD pipelines, reproduces the failure in a sandboxed micro-VM, generates verified patch commits, and submits self-correcting PRs automatically.",
+      "tradeoffs": "Increases cloud compute usage costs per test run, risks generating recursive bad-patch loops on non-deterministic or flaky test suites, and may trigger developer resistance if automated PRs pollute Git history."
+    },
+    "interviewCheatSheet": "Cursor wins by leveraging a native VS Code fork over a lightweight plugin, enabling continuous semantic codebase indexing and multi-file agentic editing (`Composer`). Its strategic moat lies in capturing developer flow state and context, transforming the IDE from a passive text editor into an active, autonomous software architect."
+  },
+  // ========================================================
   // DAY 13 (2026-11-27): DUOLINGO
   // ========================================================
   {
