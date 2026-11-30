@@ -14,6 +14,81 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 13 (2026-11-30): CURSOR
+  // ========================================================
+  {
+    "id": "cursor",
+    "week": 3,
+    "day": 13,
+    "releaseDate": "2026-11-30",
+    "name": "Cursor",
+    "category": "Developer Tools & AI Infrastructure",
+    "badgeColor": "bg-blue-100 text-blue-800 border-blue-300",
+    "iconColor": "text-blue-600",
+    "tagline": "An AI-first fork of VS Code built from the ground up for deep semantic code generation, rapid multi-file editing, and codebase-aware intelligence.",
+    "heroMetric": "Estimated $50M+ ARR scaling 500%+ YoY with over 100k daily active software engineers as of late 2024.",
+    "whatIsTheProduct": {
+      "summary": "Cursor is an AI-native integrated development environment (IDE) built as a hard fork of Microsoft Visual Studio Code. It seamlessly injects frontier language models directly into the developer edit loop via background repository indexing, multi-file edits (Composer), and context-aware auto-complete.",
+      "coreSurfaces": [
+        {
+          "name": "Tab Autocomplete & Speculative Edits",
+          "detail": "Predictive multi-line completion and inline diff previews based on real-time cursor movement, edit history, and local file dependencies."
+        },
+        {
+          "name": "Cursor Composer (`Cmd+I` / `Cmd+K`)",
+          "detail": "Agentic workspace overlay capable of creating, modifying, and refactoring multiple files simultaneously while executing terminal commands."
+        },
+        {
+          "name": "Semantic Codebase Chat (`@Codebase`)",
+          "detail": "Vector embedding search and AST analysis allowing developers to query full repository logic and retrieve relevant codebase context."
+        },
+        {
+          "name": "Terminal Error Inspector & Fix Engine",
+          "detail": "Sub-second scraping of build, lint, and runtime stack traces with automated one-click diff generation to patch bugs inline."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Global footprint with heavy concentration in North America, Western Europe, and tech hubs in India and East Asia.",
+      "motivation": "Eliminate boilerplate coding overhead, accelerate feature velocity, and quickly comprehend legacy or unfamiliar codebases.",
+      "ageDistribution": "Professional software engineers and engineering leaders aged 21-45 across startups, scale-ups, and enterprises.",
+      "retentionBenchmark": "Over 70% 30-day user retention with best-in-class daily habituation (4+ active coding hours/day)."
+    },
+    "personas": [
+      {
+        "name": "Devon (29, San Francisco) — 'The 10x Startup Lead'",
+        "archetype": "Senior Full-Stack Engineer",
+        "goal": "Ship complete micro-services and user features 3x faster without leaving the editor canvas.",
+        "painPoint": "Constantly switching contexts between web LLM chat windows and local editor files, manually pasting code snippets.",
+        "jtbd": "'When I describe a complex multi-file feature, generate the exact diffs across the entire project so I can review and merge instantly.'",
+        "behavior": "Uses Cursor 6+ hours daily; relies continuously on Composer for full-stack feature scaffoldings and rapid iteration."
+      },
+      {
+        "name": "Helena (38, London) — 'The Enterprise Staff Architect'",
+        "archetype": "Staff Platform Engineer",
+        "goal": "Onboard rapidly to massive monorepos while maintaining code quality standards and strict data privacy compliance.",
+        "painPoint": "Spending days untangling complex microservice dependencies and outdated internal technical documentation.",
+        "jtbd": "'When I query an obscure internal framework, explain the architecture and write compliant code that matches local conventions.'",
+        "behavior": "Uses semantic chat (`@Codebase`) daily; enforces strict enterprise privacy mode and custom LLM API key controls."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "Forking VS Code as a Moat and Distribution Hack",
+        "insight": "By hard-forking VS Code, Cursor eliminated migration friction by supporting existing extensions and keybindings, while gaining total GUI control to render multi-file diffs and custom UX canvas elements that standard IDE plugins cannot support."
+      },
+      {
+        "title": "Margin Optimization via Hybrid Context Retrieval",
+        "insight": "Token costs scale quadratically with context length. Cursor maintains strong unit economics by pairing lightweight local BM25 and AST parsing with server-side vector re-ranking, sending only optimal, surgical context chunks to expensive frontier LLMs."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "Autonomous Background CI/CD Agent & Live Runtime Sandbox",
+      "tradeoffs": "Requires significant background compute resources and risks developer friction if automated background test/PR generation produces noisy or incorrect pull requests."
+    },
+    "interviewCheatSheet": "Cursor wins by transforming the IDE from a passive text editor into an active agentic workspace, using a custom VS Code fork to unlock novel multi-file UX. Its defensibility relies on proprietary context retrieval, sub-second latency optimization, and deep developer workflow integration that generic API wrappers cannot match."
+  },
+  // ========================================================
   // DAY 13 (2026-11-29): CURSOR
   // ========================================================
   {
