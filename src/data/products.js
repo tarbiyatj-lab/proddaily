@@ -14,6 +14,81 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 13 (2026-12-02): CURSOR
+  // ========================================================
+  {
+    "id": "cursor",
+    "week": 3,
+    "day": 13,
+    "releaseDate": "2026-12-02",
+    "name": "Cursor",
+    "category": "Developer Tools & AI",
+    "badgeColor": "bg-blue-100 text-blue-800 border-blue-300",
+    "iconColor": "text-blue-600",
+    "tagline": "An AI-native fork of VS Code engineered to turn natural language into production code via codebase-wide semantic indexing and real-time speculative execution.",
+    "heroMetric": "$50M+ ARR run-rate within 12 months, 500k+ active developers, 4x engineer feature-shipping velocity multiplier",
+    "whatIsTheProduct": {
+      "summary": "Cursor is an AI-native code editor built as a direct fork of Microsoft's open-source VS Code. By embedding codebase-wide vector indexing, custom speculative edit models, and multi-file agentic workflows directly into the editor's renderer, Cursor shifts software engineering from manual syntax composition to high-level architectural steering.",
+      "coreSurfaces": [
+        {
+          "name": "Cmd+K In-Line Generation",
+          "detail": "Edits, refactors, and generates code directly inside active file buffers with interactive diff previews."
+        },
+        {
+          "name": "Cursor Composer",
+          "detail": "A multi-file agentic workspace that writes, modifies, and creates directory-wide files concurrently from high-level natural language prompts."
+        },
+        {
+          "name": "@ Codebase Context Router",
+          "detail": "Locally indexes repository trees to retrieve semantically relevant context fragments via symbol, file, or git-history references."
+        },
+        {
+          "name": "Predictive Tab Autocomplete",
+          "detail": "A low-latency speculative model that predicts multi-line diffs and cursor position jumps ahead of the developer's keystrokes."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Global tech hubs across North America, Europe, Israel, and APAC across high-growth startups and enterprise tech orgs",
+      "motivation": "Drastically accelerating shipping velocity, removing syntax boilerplate, and navigating complex legacy codebases effortlessly",
+      "ageDistribution": "Software Engineers, Tech Leads, and Technical Founders (Ages 21–45)",
+      "retentionBenchmark": ">85% monthly developer retention; 140%+ Net Retention Rate driven by developer-led groundswell and pro-tier seats"
+    },
+    "personas": [
+      {
+        "name": "Devon (28, San Francisco) — 'The Speed-Demon Founder'",
+        "archetype": "Full-Stack Technical Founder",
+        "goal": "Ship full-stack features and API endpoints at maximum speed to validate product-market fit before runway runs out.",
+        "painPoint": "Constantly switching contexts between browser LLMs, copy-pasting code snippets, and manually resolving broken dependencies.",
+        "jtbd": "When I prompt Cursor Composer with an API spec, I want it to update frontend components, database schemas, and backend routes simultaneously so I can launch features in minutes instead of days.",
+        "behavior": "Active 8+ hours a day; relies heavily on Composer and inline Cmd+K for initial scaffolding and rapid iteration."
+      },
+      {
+        "name": "Elena (37, Berlin) — 'The System Architect'",
+        "archetype": "Staff Software Engineer",
+        "goal": "Safely refactor legacy monorepos, untangle technical debt, and ensure architectural consistency across microservices.",
+        "painPoint": "Deciphering dense, un-documented legacy code repositories with complex internal dependencies and hidden edge cases.",
+        "jtbd": "When I query @Codebase about system logic, I want accurate structural context mapping so I can refactor core APIs without causing downstream regressions.",
+        "behavior": "Daily usage focused on @Codebase context retrieval, architectural diff auditing, and multi-line tab completions."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "The Hard-Fork Distribution Advantage",
+        "insight": "Instead of building a standalone IDE or a lightweight extension like GitHub Copilot, Cursor chose to fork VS Code entirely. This strategy allows them to modify deep C++ extension host hooks and text rendering loops for sub-50ms speculative autocomplete while maintaining 100% extension compatibility, eliminating migration friction for developers."
+      },
+      {
+        "title": "Local Semantic Vectorization vs. Token Arbitrage",
+        "insight": "Cursor bypasses LLM context window cost bottlenecks by running lightweight hybrid chunking locally on the client machine. By pre-filtering relevant AST trees before constructing token-optimized model prompts, Cursor achieves higher retrieval accuracy while controlling inference unit economics."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "Autonomous Test-Driven Repair Agent (Closed-Loop Terminal Sandbox): Integrate a background headless terminal runner directly into Composer that automatically executes test suites, captures stack traces, and iteratively patches generated code until all tests pass without manual developer intervention.",
+      "tradeoffs": "High risk of excessive token consumption loops if agents fail to converge on solutions; security concerns regarding running automated terminal commands on local machines; potential developer trust decay if hallucinated code passes poorly written assertions."
+    },
+    "interviewCheatSheet": "Cursor wins developer mindshare by transforming the IDE from a passive text editor into an active multi-file agent via custom speculative model hooks and codebase indexing. Its defensibility relies on workflow latency advantages and deep editor integration. Its primary strategic threat comes from Microsoft natively baking equivalent agentic capabilities into core VS Code."
+  },
+  // ========================================================
   // DAY 13 (2026-11-30): CURSOR
   // ========================================================
   {
