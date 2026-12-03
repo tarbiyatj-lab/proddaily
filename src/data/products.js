@@ -14,6 +14,81 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 13 (2026-12-03): CURSOR
+  // ========================================================
+  {
+    "id": "cursor",
+    "week": 3,
+    "day": 13,
+    "releaseDate": "2026-12-03",
+    "name": "Cursor",
+    "category": "AI-First Developer Tools",
+    "badgeColor": "bg-blue-100 text-blue-800 border-blue-300",
+    "iconColor": "text-blue-600",
+    "tagline": "The AI-first code editor that transforms natural language intent into multi-file architectural changes with sub-second context retrieval.",
+    "heroMetric": "Surpassed $100M+ ARR in under two years with millions of active developers and massive enterprise adoption across tech unicorns.",
+    "whatIsTheProduct": {
+      "summary": "Cursor is a fork of VS Code rebuilt from the ground up for AI-native software engineering, featuring deep codebase indexing, multi-file editing, and deterministic code generation. By owning the editor surface rather than remaining a passive sidebar extension, it directly orchestrates terminal execution, git diffs, and codebase context.",
+      "coreSurfaces": [
+        {
+          "name": "Composer (`Cmd+I`)",
+          "detail": "Multi-file conversational agent that creates, edits, and refactors across an entire repository simultaneously with user approval gates."
+        },
+        {
+          "name": "Codebase Indexing & Embeddings",
+          "detail": "Local and cloud vector embeddings of the entire project repository for hyper-relevant RAG-based context retrieval during generation."
+        },
+        {
+          "name": "Predictive Tab-Completion",
+          "detail": "Next-edit prediction engine that anticipates multi-line changes, imports, and logic jumps faster than standard keystrokes."
+        },
+        {
+          "name": "Terminal Integration & Debugging",
+          "detail": "Autonomous terminal error capture that automatically diagnoses stack traces and proposes direct, one-click terminal command fixes."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Global developer hubs (San Francisco, New York, London, Tokyo, Bengaluru)",
+      "motivation": "Maximize engineering output, bypass boilerplate fatigue, and ship complex software features 5x faster.",
+      "ageDistribution": "Software engineers and technical founders aged 22-45",
+      "retentionBenchmark": "Extremely high developer daily active usage (DAU/MAU > 60%) and viral bottom-up team expansion."
+    },
+    "personas": [
+      {
+        "name": "Alex (28, San Francisco) — 'The 10x Velocity Engineer'",
+        "archetype": "Senior Full-Stack Developer",
+        "goal": "Ship complex microservice integrations without spending hours writing repetitive boilerplate code.",
+        "painPoint": "Constantly context-switching between documentation, terminal errors, and separate chat windows.",
+        "jtbd": "When I am building a new API route, I want to describe the schema once so that the editor writes the frontend types, backend controller, and database migration automatically.",
+        "behavior": "Uses Composer constantly throughout the workday, accepting dozens of multi-file edits daily."
+      },
+      {
+        "name": "Marcus (35, Austin) — 'The Engineering Lead'",
+        "archetype": "VP of Engineering",
+        "goal": "Accelerate time-to-market for the entire engineering organization without compromising code quality.",
+        "painPoint": "Onboarding junior developers takes weeks because legacy codebases are poorly documented.",
+        "jtbd": "When a new hire joins my team, I want them to query the entire codebase via natural language so they can become autonomous in days instead of months.",
+        "behavior": "Purchases team seats and monitors organization-wide license utilization and AI code acceptance rates."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "The Fork Strategy & Distribution Moat",
+        "insight": "By forking VS Code rather than building an extension, Cursor inherits the entire massive ecosystem of extensions and themes while maintaining zero friction for developers migrating their existing workflows."
+      },
+      {
+        "title": "Context Window Arbitrage",
+        "insight": "Cursor abstracts away raw model selection (Claude 3.5 Sonnet, GPT-4o) and bundles custom vector indexing, effectively monetizing access to superior developer context infrastructure rather than raw foundation models."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "Introduce an autonomous 'CI/CD Test-Driven Loop' where the editor not only writes code and passes unit tests locally, but automatically opens a PR, monitors CI pipeline failures, and self-heals regressions without human intervention.",
+      "tradeoffs": "Extremely high infrastructure compute costs, potential risks of hallucinated security vulnerabilities, and developer resistance to fully autonomous git commits."
+    },
+    "interviewCheatSheet": "Cursor won the developer tooling wars by abandoning sidebar extensions in favor of a native VS Code fork, creating an unshakeable moat through superior codebase indexing and multi-file agentic editing that commands massive enterprise WTP."
+  },
+  // ========================================================
   // DAY 13 (2026-12-02): CURSOR
   // ========================================================
   {
