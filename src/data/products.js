@@ -14,6 +14,81 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 13 (2026-12-04): CURSOR
+  // ========================================================
+  {
+    "id": "cursor",
+    "week": 3,
+    "day": 13,
+    "releaseDate": "2026-12-04",
+    "name": "Cursor",
+    "category": "AI Developer Platform",
+    "badgeColor": "bg-blue-100 text-blue-800 border-blue-300",
+    "iconColor": "text-blue-600",
+    "tagline": "The AI-native code editor designed to turn natural language intent into multi-file codebase execution.",
+    "heroMetric": "Surpassed $100M+ annualized revenue run-rate within 24 months, with >70% active daily usage among top-tier software engineering teams.",
+    "whatIsTheProduct": {
+      "summary": "Cursor is a purpose-built fork of VS Code engineered from the ground up for deep AI integration, combining local IDE familiarity with proprietary indexing pipelines and speculative decoding models. It enables developers to query, edit, and orchestrate changes across entire enterprise codebases via agentic context aggregation rather than superficial single-line autocompletions.",
+      "coreSurfaces": [
+        {
+          "name": "Composer (`Cmd+I`)",
+          "detail": "A multi-file generative canvas that parses intent, synthesizes a dependency graph, and applies atomic unified diffs across multiple files simultaneously with real-time linter feedback loops."
+        },
+        {
+          "name": "Tab Autocomplete Engine",
+          "detail": "A custom fine-tuned low-latency model that predicts multi-line edits, cursors jumps, and cursor-follow modifications using speculative decoding, achieving sub-100ms next-token latency."
+        },
+        {
+          "name": "Codebase Semantic Indexing (`@Codebase`)",
+          "detail": "A local and cloud vector embedding sync pipeline that breaks down repositories into chunked ASTs, computing semantic proximity and reranking symbols to supply frontier LLMs with hyper-relevant context windows."
+        },
+        {
+          "name": "In-Line Diff Review & Instant Rollback",
+          "detail": "A granular, interactive inline git-style diff interface allowing developers to accept, reject, or iteratively refine AI modifications line-by-line via keyboard shortcuts without leaving context."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Global footprint with heavy concentration in North America (45%), Western Europe (28%), and developer hubs across APAC (20%).",
+      "motivation": "Compressing engineering cycle time, unblocking complex refactors, and accelerating codebase comprehension in massive polyglot monorepos.",
+      "ageDistribution": "22-48 years old; predominantly professional full-stack, backend, and platform software engineers, startup technical founders, and enterprise engineering leads.",
+      "retentionBenchmark": "Industry-leading developer tool retention with >65% D30 retention and >140% net revenue retention (NRR) driven by bottoms-up viral seat expansion within engineering pods."
+    },
+    "personas": [
+      {
+        "name": "Julian (27, San Francisco) — 'The High-Velocity Founder'",
+        "archetype": "Startup CTO / Solo Builder",
+        "goal": "Ship entire production-grade full-stack features end-to-end within hours without context switching.",
+        "painPoint": "Vanilla Copilot was limited to single-file token completion, forcing manual copy-pasting between browser LLM tabs and local editors to refactor state across frontend and backend boundaries.",
+        "jtbd": "When I build an end-to-end stripe billing integration, I want Cursor to generate the schema, route handlers, and UI hooks across 5 files at once, so I can deploy to production before noon.",
+        "behavior": "Active 8+ hours a day; drives 80% of edits through `Cmd+K` inline prompts and Composer runs with zero external browser search tabs open."
+      },
+      {
+        "name": "Ananya (35, Seattle) — 'The Enterprise Staff Architect'",
+        "archetype": "Staff Software Engineer in Monorepo Infra",
+        "goal": "Execute sweeping architectural migrations, upgrade deprecated APIs, and onboard engineers to complex internal frameworks rapidly.",
+        "painPoint": "Cognitive overload when tracing downstream dependencies and writing boilerplate migration code across hundreds of micro-packages.",
+        "jtbd": "When breaking changes are introduced to our core telemetry SDK, I want an agentic tool to inspect all consumers in our monorepo and author syntactically sound diffs, so our platform team avoids weeks of mechanical refactoring.",
+        "behavior": "Runs `@Codebase` queries daily for codebase discovery and relies on Composer's terminal execution loop to auto-fix compilation errors across internal CI modules."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "The VS Code Fork Wedge & Zero Switching Cost",
+        "insight": "By hard-forking VS Code rather than building an isolated IDE or lightweight extension, Cursor instantly inherited the vast ecosystem of existing extensions, custom keybindings, and themes. This erased the switching friction that historically killed new developer tools, converting switching cost from a high-friction installation into a 30-second one-click import."
+      },
+      {
+        "title": "Context Retrieval Moat Over Raw Frontier Foundation Models",
+        "insight": "Cursor does not compete on training multi-trillion parameter base models; its structural advantage is the proprietary retrieval-augmented generation (RAG) pipeline optimized for codebases. By extracting AST boundaries, tracing git blame recency, and leveraging custom low-latency rerankers, Cursor feeds frontier models (Claude 3.5 Sonnet, GPT-4o) dramatically higher-signal context than generic IDE plugins can provide."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "Autonomous Shadow-Branch CI/CD Agent: Introduce continuous asynchronous background branches where Cursor intercepts failed CI pipelines, reproduces test regressions in headless containers, autonomously generates fix diffs, and opens pre-validated draft PRs before a human engineer even reads the incident log.",
+      "tradeoffs": "Massive increase in token and container compute costs that pressure gross margins; risk of hallucinated patch loops that pass brittle tests while silently degrading domain invariants; security concerns regarding autonomous agents holding write permissions to enterprise repository branches."
+    },
+    "interviewCheatSheet": "Cursor's defensibility lies not in frontier LLMs, but in low-latency contextual intelligence—mastering AST-aware embeddings, speculative autocompletions, and frictionless multi-file diff rendering. By forking VS Code, they eliminated user switching costs, creating a high-velocity bottoms-up developer motion that drives enterprise expansion via measurable productivity gains."
+  },
+  // ========================================================
   // DAY 13 (2026-12-03): CURSOR
   // ========================================================
   {
