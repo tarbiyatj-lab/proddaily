@@ -14,6 +14,81 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 13 (2026-12-05): CURSOR
+  // ========================================================
+  {
+    "id": "cursor",
+    "week": 3,
+    "day": 13,
+    "releaseDate": "2026-12-05",
+    "name": "Cursor",
+    "category": "AI Developer Platform",
+    "badgeColor": "bg-blue-100 text-blue-800 border-blue-300",
+    "iconColor": "text-blue-600",
+    "tagline": "A native fork of VS Code engineered around bespoke LLM context indexing to automate full-codebase generation and editing.",
+    "heroMetric": "$100M+ ARR run-rate achieved within 18 months of launch; >50% weekly active user retention among professional developers.",
+    "whatIsTheProduct": {
+      "summary": "Cursor is an AI-first integrated development environment (IDE) hard-forked from VS Code that deeply embeds foundation models into developer workflows. It bypasses conventional autocomplete by indexing local repositories into a custom vector and graph representation, enabling multi-file edits, inline natural language refactoring, and agentic terminal execution.",
+      "coreSurfaces": [
+        {
+          "name": "Composer (Multi-File Agent)",
+          "detail": "A global generation canvas (`Cmd+I`) that reasons across directory boundaries, generating unified git diffs across multiple files simultaneously with automated speculative execution."
+        },
+        {
+          "name": "Semantic Codebase Indexing",
+          "detail": "A local and cloud-hybrid embeddings pipeline that pre-computes ASTs, symbol references, and semantic chunks to feed targeted context into large context window LLMs via `@codebase` triggers."
+        },
+        {
+          "name": "Predictive Inline Diff Editor",
+          "detail": "Custom-trained speculative decoding models running parallel to user keystrokes (`Tab`), predicting the next cursor jump, variable substitution, and syntactic completion across consecutive edits."
+        },
+        {
+          "name": "Context-Aware Terminal & Fixer",
+          "detail": "An integrated shell listener that intercepts non-zero exit codes, parses stack traces, and auto-proposes executable terminal fixes without context switching."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Global; heavy concentration across North America (US, Canada), Western Europe, and tech hubs in India and Japan.",
+      "motivation": "Drastic reduction in developer toil, accelerated scaffolding, and eliminating context-switching between IDE and external browser-based AI chats.",
+      "ageDistribution": "22–45 years old; full-stack software engineers, infrastructure engineers, and high-velocity startup technical founders.",
+      "retentionBenchmark": ">75% month-1 enterprise cohort retention, with >130% Net Revenue Retention (NRR) driven by bottom-up individual pro seat conversion to team workspaces."
+    },
+    "personas": [
+      {
+        "name": "Siddharth (29, San Francisco) — 'The 10x Staff Architect'",
+        "archetype": "High-Velocity Tech Lead",
+        "goal": "Ship cross-stack features and refactor legacy microservices in hours instead of sprints.",
+        "painPoint": "Vanilla Copilot lacks repository-wide dependency awareness, hallucinating dead imports and breaking contracts across sibling directories.",
+        "jtbd": "When I need to add an endpoint touching our database schema, ORM layer, and frontend client, I want Cursor to ingest the entire interface delta so I can review unified diffs instead of writing glue code.",
+        "behavior": "Spends 6+ hours daily inside Cursor; executes 40+ Composer generations daily, relying heavily on `@commit` and `@web` annotations to feed external API docs into context."
+      },
+      {
+        "name": "Ananya (34, Bengaluru) — 'The Enterprise Platform Engineer'",
+        "archetype": "Engineering Manager & Code Reviewer",
+        "goal": "Standardize code hygiene and onboard junior developers quickly onto proprietary internal frameworks.",
+        "painPoint": "Junior engineers waste days navigating internal boilerplate and interpreting cryptic multi-layer build failures.",
+        "jtbd": "When my developers encounter opaque build breaks or legacy interfaces, I want an in-IDE assistant grounded in our private repository context to unblock them automatically.",
+        "behavior": "Administers team policies, sets up `.cursorrules` files in git repositories, and monitors team-level usage quotas and cost-per-seat utilization weekly."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "The Fork Moat vs. Extension Vulnerability",
+        "insight": "While competitors built lightweight VS Code extensions constrained by Microsoft's limited Extension API, Cursor took the high-overhead route of maintaining a bespoke VS Code fork. This architectural decision grants them low-level control over cursor rendering, virtual DOM diff overlays, and custom keyboard interception loops, creating a tactile speed and interaction moat that generic plugins physically cannot replicate."
+      },
+      {
+        "title": "Inverted Inference Unit Economics",
+        "insight": "Cursor absorbs heavy upfront GPU inference costs on flat $20/month seats through intelligent model-routing: routing deterministic token completions to hyper-fast, low-cost speculative models, while reserving expensive frontier reasoning models (e.g., Claude 3.5 Sonnet) for high-entropy `@codebase` and Composer invocations, backed by soft usage caps that nudge power users toward usage-based billing."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "Autonomous Background Test-Driven Synthesis Loop: Evolve Composer from a synchronous interactive assistant into an asynchronous background daemon that proactively ingests failing CI logs, spins up isolated containerized sandboxes, generates passing test coverage alongside code fixes, and submits pre-verified pull requests while the engineer sleeps.",
+      "tradeoffs": "Massive increase in server-side compute and ephemeral sandbox virtualization overhead; risk of developer alienation if autonomous pull requests induce notification fatigue or introduce subtle, unreviewed semantic bugs into mission-critical production pipelines."
+    },
+    "interviewCheatSheet": "Cursor's strategic brilliance lies in using a hard fork of VS Code to break past IDE UI limitations, combining bespoke contextual AST indexing with frontier reasoning models. Their defensive moat is not the underlying LLM—which is commoditized—but the proprietary context-assembly pipeline, sub-50ms UX diff integration, and high switching costs once an engineer customizes their IDE bindings and `.cursorrules`."
+  },
+  // ========================================================
   // DAY 13 (2026-12-04): CURSOR
   // ========================================================
   {
