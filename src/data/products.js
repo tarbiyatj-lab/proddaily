@@ -14,6 +14,81 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 13 (2026-12-06): CURSOR
+  // ========================================================
+  {
+    "id": "cursor",
+    "week": 3,
+    "day": 13,
+    "releaseDate": "2026-12-06",
+    "name": "Cursor",
+    "category": "Developer Tools & AI",
+    "badgeColor": "bg-blue-100 text-blue-800 border-blue-300",
+    "iconColor": "text-blue-600",
+    "tagline": "An AI-native fork of VS Code engineered to turn developers into 10x systems architects via deep codebase indexing.",
+    "heroMetric": "$100M+ ARR run-rate within 24 months, 90%+ daily active engineer retention across elite tech teams, handling tens of millions of edits daily.",
+    "whatIsTheProduct": {
+      "summary": "Cursor is a purpose-built, AI-first integrated development environment (IDE) forked from VS Code that deeply couples local editor state with frontier LLMs. By combining real-time tree-sitter AST parsing, custom vector embeddings, and low-latency speculative edits, it automates multi-file refactoring, autonomous terminal debugging, and semantic codebase retrieval without breaking familiar developer ergonomics.",
+      "coreSurfaces": [
+        {
+          "name": "Composer (`Cmd+I`) Multi-File Orchestrator",
+          "detail": "An agentic workspace modal that generates, modifies, and resolves diffs across multiple files simultaneously with single-click visual patch acceptance."
+        },
+        {
+          "name": "Shadow Workspace & Speculative Autocomplete (Copilot++ / Cursor Tab)",
+          "detail": "A custom inference engine predicting not just tokens, but cursor movements and multi-line structural edits before the developer tabs through."
+        },
+        {
+          "name": "Codebase RAG & Semantic Indexing (`@codebase`)",
+          "detail": "Local-remote hybrid indexing using AST chunking and vector embeddings, enabling natural language querying over 100k+ line codebases with exact symbol resolution."
+        },
+        {
+          "name": "Integrated AI Terminal & Automated Fix-Loops",
+          "detail": "Native shell execution monitoring that captures exit codes and stack traces, auto-suggesting context-aware shell commands and file corrections in one stroke."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Global developer hubs: North America (US/Canada 45%), Europe (UK, Germany, France 30%), APAC (India, Japan, Singapore 20%), LATAM (5%).",
+      "motivation": "Compressing engineering cycle times, eliminating boilerplate syntax friction, and accelerating onboarding to complex legacy codebases.",
+      "ageDistribution": "22–45 years old; professional software engineers, founding engineers, staff architects, and high-velocity indie builders.",
+      "retentionBenchmark": "Industry-leading bottoms-up PLG stickiness: ~75% 30-day cohort retention, with high net negative churn and viral word-of-mouth team expansion."
+    },
+    "personas": [
+      {
+        "name": "Arjun (27, San Francisco) — 'The Velocity-Obsessed Founding Engineer'",
+        "archetype": "Startup Builder / Full-Stack Generalist",
+        "goal": "Ship complete end-to-end features, migrations, and API integrations within hours rather than multi-day sprints.",
+        "painPoint": "Context-switching between IDE, browser chat windows, terminal error logs, and API documentation destroyed his deep work flow state.",
+        "jtbd": "When I need to scaffold an unfamiliar framework or schema migration, help me execute the multi-file changes cleanly so I can ship to production before our demo.",
+        "behavior": "Uses Cursor Tab continuously; triggers Composer (`Cmd+I`) 40+ times per day across full-stack Next.js and Go repositories."
+      },
+      {
+        "name": "Katarina (38, Berlin) — 'The Systems Architect at Scale'",
+        "archetype": "Staff Software Engineer / Platform Lead",
+        "goal": "Navigate, safely refactor, and review critical logic across a 500,000-line monolithic enterprise microservices repository.",
+        "painPoint": "Standard AI plugins hallucinated non-existent internal utilities, lacked repository context, and could only edit one active file at a time.",
+        "jtbd": "When I refactor core authentication primitives across dozens of dependent services, map the exact dependency graph so I don't introduce silent regressions.",
+        "behavior": "Relies heavily on `@codebase`, `@docs`, and symbol indexing; runs multi-file diff inspections during architectural reviews 5 days a week."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "The Fork Moat vs. Extension Commodity Trap",
+        "insight": "By forking VS Code rather than deploying as an extension (like GitHub Copilot), Cursor gains complete control over UX primitives: rendering custom inline diffs, intercepting keystrokes before the editor updates, and hosting shadow background language servers that extensions cannot sandbox."
+      },
+      {
+        "title": "Model-Agnostic Arbitrage & Inference Efficiency",
+        "insight": "Cursor avoids lock-in to any single AI foundation lab by dynamically routing prompts between Claude 3.5 Sonnet, GPT-4o, and proprietary lightweight speculative models, allowing them to optimize for token-per-second latency on autocomplete while preserving deep reasoning for Composer."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "Autonomous Background CI/PR Healing Agent: Extend Cursor from an active editor into an asynchronous headless reviewer that monitors GitHub actions, checks out failing PR branches in a remote sandbox, reproduces flakey tests, and opens clean self-healing PRs before an engineer starts their morning standup.",
+      "tradeoffs": "Exposes Cursor to enterprise security scrutiny around automated code pushes, risks unbounded cloud compute costs from looping test runners, and could generate PR spam if confidence scoring is imperfect."
+    },
+    "interviewCheatSheet": "Cursor captures developer mindshare by solving the 'context fragmentation' problem of LLM coding through full editor ownership. Its defensive moat isn't proprietary frontier models, but proprietary context retrieval (AST-aware repo indexing) and near-zero-latency UX integration (speculative editing). They monetize via a high-margin $20/user/mo PLG seat expansion model that enterprise teams voluntarily expense to replace legacy IDE setups."
+  },
+  // ========================================================
   // DAY 13 (2026-12-05): CURSOR
   // ========================================================
   {
