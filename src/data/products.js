@@ -14,6 +14,81 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 13 (2026-12-07): CURSOR
+  // ========================================================
+  {
+    "id": "cursor",
+    "week": 3,
+    "day": 13,
+    "releaseDate": "2026-12-07",
+    "name": "Cursor",
+    "category": "Developer Tools & AI IDE",
+    "badgeColor": "bg-blue-100 text-blue-800 border-blue-300",
+    "iconColor": "text-blue-600",
+    "tagline": "An AI-first code editor built as a VS Code fork that transforms software engineers into high-throughput systems architects via deep codebase indexing and agentic multi-file generation.",
+    "heroMetric": "100K+ paying developers, $10M+ ARR scaling 10x YoY, processing over 1B tokens daily with sub-100ms multi-file speculative edits.",
+    "whatIsTheProduct": {
+      "summary": "Cursor is an AI-native fork of Visual Studio Code engineered specifically for agentic code generation, context retrieval, and repository-wide refactoring. By replacing manual keystrokes with deep semantic codebase indexing and multi-file orchestration, Cursor shifts developer interaction from writing raw syntax to directing high-level LLM intent.",
+      "coreSurfaces": [
+        {
+          "name": "Cmd+K Inline Generation & Editing",
+          "detail": "Sub-word diffing engine embedded directly in the active editor surface, allowing localized code rewrites, inline bug fixing, and context-aware transformations in under 200ms."
+        },
+        {
+          "name": "Composer (Multi-File Agentic Workspace)",
+          "detail": "An agentic modal (Cmd+I) that plans, creates, and refactors multiple repository files simultaneously while executing terminal feedback loops and AST validation."
+        },
+        {
+          "name": "Codebase Context Ingestion (@Codebase)",
+          "detail": "Custom vector indexing pipeline using Merkle trees, AST parsing, and hybrid semantic search to feed precise whole-repository context into model prompts."
+        },
+        {
+          "name": "Shadow Workspace & Fast Apply",
+          "detail": "Background language server execution engine that computes speculative diffs, validates linter checks, and applies model outputs instantaneously without disrupting developer flow."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Global footprint concentrated in major tech hubs (San Francisco, New York, London, Tokyo, Berlin, Bangalore).",
+      "motivation": "Eliminating boilerplate engineering, instantly navigating massive unfamiliar codebases, and accelerating engineering velocity.",
+      "ageDistribution": "Software engineers, tech leads, and platform architects aged 20–48.",
+      "retentionBenchmark": "140%+ Net Retention Rate (NRR) driven by organic seat expansion within engineering teams and DAU/MAU > 75%."
+    },
+    "personas": [
+      {
+        "name": "Devon (29, San Francisco) — 'The Speed Demon Tech Lead'",
+        "archetype": "Senior Full-Stack Engineer / Tech Lead",
+        "goal": "Ship cross-stack features 3x faster without leaving state of flow or manually reading thousands of lines of legacy code.",
+        "painPoint": "Friction from context-switching between ChatGPT web apps, copying raw diffs, and dealing with legacy tab-autocompletes that lack full repository context.",
+        "jtbd": "When I am tasked with building a feature across multiple microservices, I want the editor to automatically index the AST and write coordinate diffs, so I can deploy without spending hours hunting dependencies.",
+        "behavior": "Active 8+ hours/day; triggers Cmd+K for localized micro-edits 50+ times/day and Composer for multi-file feature scaffolding 10+ times/day."
+      },
+      {
+        "name": "Elena (38, Zurich) — 'The Systems & Platform Architect'",
+        "archetype": "Staff Engineer / Platform Lead",
+        "goal": "Enforce enterprise architectural standards, execute safe platform migrations, and onboard junior engineers rapidly.",
+        "painPoint": "Engineers writing non-idiomatic code that breaks systemic patterns, causing massive code-review overhead and technical debt accumulation.",
+        "jtbd": "When migrating legacy microservices to modern framework versions, I want an AI agent to execute edits across dozens of files while maintaining type safety and passing unit tests.",
+        "behavior": "Configures repository `.cursorrules` files, sets system context guidelines, and initiates heavy batch Composer runs 4–5 times/week."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "Zero-Friction VS Code Migration Trojan Horse",
+        "insight": "By hard-forking open-source VS Code, Cursor completely bypasses the developer adoption wall. Engineers import their exact extensions, keybindings, state, and themes in a single click, turning migration friction into instant activation."
+      },
+      {
+        "title": "Moat Shift from Foundation Models to Ingestion Latency & UX",
+        "insight": "As underlying LLM intelligence commoditizes across OpenAI, Anthropic, and open-source models, Cursor's true moat is its proprietary local file indexing, real-time AST validation, fast speculative diff rendering, and micro-latency UI execution."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "Autonomous Cloud CI/CD Self-Healing Agent: Expand Cursor from local desktop execution into an asynchronous server-side PR reviewer and autonomous CI fixer. When a GitHub pipeline fails, Cursor Cloud spins up a headless sandbox, reproduces the failure log, executes multi-file code fixes, verifies tests, and submits a corrected PR automatically.",
+      "tradeoffs": "Extremely high compute costs per run, risk of generating hallucinated regression fixes, friction with enterprise cloud network permissions, and potential developer trust decay if automated commits bypass manual oversight."
+    },
+    "interviewCheatSheet": "Cursor wins distribution by leveraging VS Code's open open-source ecosystem while building its competitive moat around low-latency codebase indexing (AST/Merkle trees) and multi-file agentic UX rather than proprietary frontier LLMs. Monetization combines seat-based SaaS subscriptions with usage-based AI token tiers, establishing Cursor as the pioneer operating system for AI-augmented software development."
+  },
+  // ========================================================
   // DAY 13 (2026-12-06): CURSOR
   // ========================================================
   {
