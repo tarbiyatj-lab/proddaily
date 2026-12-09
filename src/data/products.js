@@ -14,6 +14,81 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 13 (2026-12-09): CURSOR
+  // ========================================================
+  {
+    "id": "cursor",
+    "week": 3,
+    "day": 13,
+    "releaseDate": "2026-12-09",
+    "name": "Cursor",
+    "category": "AI Developer Platform",
+    "badgeColor": "bg-blue-100 text-blue-800 border-blue-300",
+    "iconColor": "text-blue-600",
+    "tagline": "A native fork of VS Code transforming ambient codebase context into deterministic software engineering acceleration.",
+    "heroMetric": "$100M+ ARR run-rate within 24 months, 1M+ active developers, and ~90% daily active workflow retention among core technical teams.",
+    "whatIsTheProduct": {
+      "summary": "Cursor is an AI-first Integrated Development Environment (IDE) built as a hard fork of VS Code. It marries client-side language server protocols with cloud-based vector indexing and proprietary speculative decoding models, enabling engineers to generate, refactor, and orchestrate code across multi-file repositories in natural language.",
+      "coreSurfaces": [
+        {
+          "name": "Composer (`Cmd+I`)",
+          "detail": "Multi-file generative agent that creates file diffs, executes lint checks, and orchestrates cross-repo architectural refactors simultaneously."
+        },
+        {
+          "name": "Predictive Inline Copilot (Tab Completion)",
+          "detail": "Custom speculative decoding model that predicts cursor travel locations and multi-line changes up to three steps ahead based on local git history."
+        },
+        {
+          "name": "Semantic Context Indexing (`@Codebase`)",
+          "detail": "Local-and-cloud hybrid vector embedding engine that chunks symbols, syntax trees, and commit histories to answer natural language queries without context window overflow."
+        },
+        {
+          "name": "In-Line Diff & Error Auto-Fix",
+          "detail": "Instant in-situ terminal and compiler stack-trace ingestion that applies unified patch diffs directly in the buffer with zero copy-pasting."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Global developer hubs: North America (45%), Western Europe (25%), APAC (20%), LatAm/MEA (10%).",
+      "motivation": "Compressing engineering cycle time, eliminating boilerplate context-switching, and navigating unfamiliar monorepos without manual documentation trawling.",
+      "ageDistribution": "21–45 (Software Engineers, Tech Leads, Solopreneurs, and Founding Engineers).",
+      "retentionBenchmark": ">70% D30 seat retention and >140% net revenue retention (NRR) driven by bottom-up organic developer adoption."
+    },
+    "personas": [
+      {
+        "name": "Arjun (27, San Francisco) — 'The Speedrunner Founder'",
+        "archetype": "Full-Stack Startup Founder",
+        "goal": "Ship production-ready SaaS MVPs and iterate on customer feedback loops in hours rather than weeks.",
+        "painPoint": "Cognitive overhead of writing glue code, Docker manifests, and repetitive database migration scripts.",
+        "jtbd": "When I need to wire an unfamiliar third-party API into my backend, help me write the entire typed integration with tests so I can ship before my daily standup.",
+        "behavior": "Spends 8+ hours/day inside Composer, using voice-to-text prompts and rapid multi-file diff approvals."
+      },
+      {
+        "name": "Sarah (34, London) — 'The Staff Platform Architect'",
+        "archetype": "Enterprise Infrastructure Engineer",
+        "goal": "Modernize legacy distributed microservices and onboard junior engineers across millions of lines of untyped code.",
+        "painPoint": "Language extensions breaking, massive token limits on standard LLM wrappers, and enterprise IP security friction.",
+        "jtbd": "When I migrate our legacy services to a modern RPC framework, trace every dependent service across the monorepo so our deployment breaks zero production contracts.",
+        "behavior": "Relies on `@Codebase` and `@Docs` context injection to audit pull requests and debug CI/CD failures."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "The VS Code Hard Fork Advantage vs. Extension Sandbox",
+        "insight": "By forking VS Code instead of building an extension, Cursor controls the rendering pipeline, text buffer state, and event loop. This enables multi-cursor speculative tab completions and custom UI diff overlays that extensions like GitHub Copilot are structurally forbidden from implementing within Microsoft's constrained sandbox."
+      },
+      {
+        "title": "Token Economics: Shadow Model Routing & Custom Speculation",
+        "insight": "Running frontier models (Claude 3.5 Sonnet, GPT-4o) on every keystroke destroys gross margins. Cursor routes mundane autocompletions through low-latency custom-trained spec models running on dedicated inference infra, only invoking frontier foundation models for Composer multi-file transformations, preserving a 60%+ blended software margin."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "Autonomous Background Test-and-Heal Runtime: Shift Cursor from reactive co-editing to an asynchronous background worker that spins up local headless dev containers, auto-runs regression tests against proposed diffs, inspects failure logs, and self-heals code before the engineer ever reviews the diff.",
+      "tradeoffs": "Massive local compute spikes or substantial cloud VM orchestration costs, potential loop hallucinations that introduce silent security vulnerabilities, and developer distrust from opaque code transformations occurring outside the active editor viewport."
+    },
+    "interviewCheatSheet": "Cursor captures enterprise developer spend by shifting AI from a side-panel novelty into the editor's primary execution plane via a proprietary VS Code fork. Its defensibility stems not from base LLMs, but from proprietary speculative autocomplete models, superior codebase-wide indexing, and keyboard-first developer ergonomics that create insurmountable muscle-memory switching costs."
+  },
+  // ========================================================
   // DAY 13 (2026-12-08): CURSOR
   // ========================================================
   {
