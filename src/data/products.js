@@ -14,6 +14,81 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 13 (2026-12-10): CURSOR
+  // ========================================================
+  {
+    "id": "cursor_ai",
+    "week": 3,
+    "day": 13,
+    "releaseDate": "2026-12-10",
+    "name": "Cursor",
+    "category": "AI Developer Platform",
+    "badgeColor": "bg-blue-100 text-blue-800 border-blue-300",
+    "iconColor": "text-blue-600",
+    "tagline": "A native fork of VS Code engineered to turn LLMs from passive code completers into autonomous codebase copilots.",
+    "heroMetric": "$100M+ ARR pace within 18 months of launch, 40,000+ paying enterprise customers, and >70% D30 active developer retention.",
+    "whatIsTheProduct": {
+      "summary": "Cursor is an AI-first integrated development environment (IDE) built as a hard fork of Microsoft's VS Code. It bridges deep local codebase context with frontier LLMs through custom semantic indexing, speculative multi-file editing, and bespoke inline diff engines.",
+      "coreSurfaces": [
+        {
+          "name": "Composer (`Cmd+I`)",
+          "detail": "Multi-file speculative code generation canvas capable of reading workspace graphs, generating atomic diffs across dozens of files simultaneously, and executing terminal commands natively."
+        },
+        {
+          "name": "Shadow Workspace & Local Vector Index",
+          "detail": "Continuous background indexing engine using Merkle trees, AST parsing, and local vector embeddings to compress full-repo architecture into optimal context windows with sub-second retrieval."
+        },
+        {
+          "name": "Cursor Tab (Copilot++ Speculative Autocomplete)",
+          "detail": "Custom-trained speculative decoding model that predicts not just the next token, but the developer's entire next structural refactor, cursor movement, and multi-line edits."
+        },
+        {
+          "name": "Chat & Codebase Q&A (`Cmd+L`)",
+          "detail": "Sidebar context orchestrator allowing targeted file pinning (`@Files`), web scraping documentation (`@Docs`), and git commit history exploration with live model switching."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Global developer footprint, led by North America (45%), Western Europe (25%), and APAC tech hubs (20%).",
+      "motivation": "Eliminating boilerplate generation, navigating massive unfamiliar codebases, and 5x-ing sprint velocity without context switching.",
+      "ageDistribution": "Primary users: 22-42 year-old software engineers, full-stack builders, technical founders, and enterprise engineering orgs.",
+      "retentionBenchmark": "Industry-leading ~75% 30-day developer retention and net revenue retention (NRR) exceeding 150% via seat expansion."
+    },
+    "personas": [
+      {
+        "name": "Julian (27, Berlin) — 'The Speedrunner'",
+        "archetype": "Senior Full-Stack Engineer at a Series A Startup",
+        "goal": "Ship entire production-grade features in hours instead of days with zero manual boilerplate.",
+        "painPoint": "Vanilla Copilot generates brittle single-line completions without understanding foreign workspace dependencies or schema migrations.",
+        "jtbd": "When I build an end-to-end CRUD feature across four repos, help me generate schema, backend controllers, and frontend hooks all at once so I can review diffs rather than write syntax.",
+        "behavior": "Runs Composer sessions 40+ times daily, keeps Cursor open 8 hours/day, uses `@Docs` for zero-day SDK releases."
+      },
+      {
+        "name": "Priya (38, San Francisco) — 'The Platform Lead'",
+        "archetype": "Staff Architect at a 500-Engineer Enterprise",
+        "goal": "Accelerate onboarding ramp time for incoming engineers while maintaining strict code quality, privacy, and architectural guidelines.",
+        "painPoint": "Engineers waste weeks navigating tribal codebase lore; public AI tools fail on proprietary enterprise frameworks and raise IP compliance flags.",
+        "jtbd": "When a new engineer touches our legacy monolith, give them an air-gapped assistant that understands our internal patterns without sending source code to train public models.",
+        "behavior": "Deploys SOC2-compliant enterprise team spaces, monitors company-wide token consumption, writes custom `.cursorrules` files."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "The Fork Moat vs. Extension Fragility",
+        "insight": "By hard-forking VS Code rather than distributing an extension, Cursor captured total sovereignty over low-level editor internals: shadow buffers, keystroke event loops, and speculative AST diff rendering. This architectural choice enabled sub-50ms UX tricks that VS Code's extension API intentionally throttles, creating an insurmountable responsiveness gap over GitHub Copilot."
+      },
+      {
+        "title": "Margin Squeeze vs. Model Arbitrage",
+        "insight": "Cursor absorbs astronomical underlying model inference costs (Claude 3.5 Sonnet, GPT-4o) on flat $20/month developer tiers. They survive and profit via a tiered fallback architecture: routing fast predictions to proprietary, ultra-light speculative fine-tunes while reserving expensive frontier calls for structured Composer diffs, creating high gross margins at scale."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "Autonomous CI/CD Self-Healing Daemon: Extend Cursor beyond the local IDE into a headless GitHub App agent that intercepts failed PR pipelines, runs headless local shadow builds in an isolated sandbox, reproduces test regressions, and submits verified git commits directly to open PRs.",
+      "tradeoffs": "Massive enterprise trust hurdle giving write permissions to automated git commits; severe compute cost of executing sandboxed builds; user risk of pipeline loop exhaustion on non-deterministic flaky tests."
+    },
+    "interviewCheatSheet": "Cursor proves that the IDE layer, not the foundation model, captures developer workflow value. By hard-forking VS Code, they achieved unconstrained control over context orchestration, speculative editing UX, and workspace vectorization. Their enterprise moat relies on zero-friction migration (1-click import of keybindings and extensions) combined with proprietary context-retrieval algorithms that make third-party frontier LLMs dramatically smarter."
+  },
+  // ========================================================
   // DAY 13 (2026-12-09): CURSOR
   // ========================================================
   {
