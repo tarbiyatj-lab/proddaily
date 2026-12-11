@@ -14,6 +14,81 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 13 (2026-12-11): CURSOR
+  // ========================================================
+  {
+    "id": "cursor",
+    "week": 3,
+    "day": 13,
+    "releaseDate": "2026-12-11",
+    "name": "Cursor",
+    "category": "AI Developer Platform",
+    "badgeColor": "bg-blue-100 text-blue-800 border-blue-300",
+    "iconColor": "text-blue-600",
+    "tagline": "The AI-native code editor designed for seamless human-model pair programming and hyper-fast codebase synthesis.",
+    "heroMetric": "$100M+ ARR run-rate reached in under 18 months; tens of thousands of daily enterprise & indie engineer DAUs with >80% 30-day cohort retention.",
+    "whatIsTheProduct": {
+      "summary": "Cursor is an AI-first fork of VS Code that integrates proprietary context engines and LLMs directly into the core editing loop. Unlike bolt-on extensions, it leverages deep local indexers, custom tree-sitter AST parsers, and shadow workspaces to enable multi-file autonomous generation, instant inline edits, and semantic repository navigation.",
+      "coreSurfaces": [
+        {
+          "name": "Composer (Multi-File Agentic Orchestrator)",
+          "detail": "Floating or pane-docked canvas (Cmd+I) capable of planning, executing, and reviewing changes across dozens of files simultaneously using speculative diffing and automated terminal execution."
+        },
+        {
+          "name": "Copilot++ / Cursor Tab (Speculative Next-Action Engine)",
+          "detail": "Proprietary, low-latency autocomplete model trained on edit trajectories that predicts not just the next token, but the cursor's next jump location and multi-line semantic refactor."
+        },
+        {
+          "name": "Semantic Indexing & Codebase RAG (`@Codebase`)",
+          "detail": "Vectorized local and cloud-synced embeddings coupled with BM25 keyword search and live symbol graphs to feed LLMs dense, relevant repository context within token budgets."
+        },
+        {
+          "name": "Inline Edit & Terminal Agent (Ctrl+K)",
+          "detail": "In-situ surgical code modification and terminal error remediation that interprets stack traces, executes CLI commands, and auto-corrects compiler failures with one-click diff acceptance."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Global; dominant adoption across US (SF, Seattle, NYC), Europe (London, Berlin), and APAC tech hubs (Tokyo, Bengaluru).",
+      "motivation": "Eliminating boilerplate generation, cutting cognitive load during large refactors, and accelerating shipping velocity from ideation to production PR.",
+      "ageDistribution": "Ages 22-45; professional software engineers, engineering managers, AI researchers, and technical founders.",
+      "retentionBenchmark": "Industry-leading ~75-80% 30-day developer retention; >140% net revenue retention driven by bottom-up seat expansion and tiered model usage."
+    },
+    "personas": [
+      {
+        "name": "Nikhil (28, San Francisco) — 'The 10x Builder'",
+        "archetype": "Senior Full-Stack Startup Engineer",
+        "goal": "Ship entire production-ready feature verticals in hours rather than days without context switching to browser docs.",
+        "painPoint": "Vanilla Copilot was limited to single-file token completion and constantly hallucinated internal API contracts.",
+        "jtbd": "When I build an unfamiliar integration, help me synthesize cross-file state, types, and schema migrations so I can ship with zero manual boilerplate.",
+        "behavior": "Spends 8+ hours/day in Cursor, uses Composer (Cmd+I) 40+ times daily, relies on `@Docs` for rapid third-party SDK adoption."
+      },
+      {
+        "name": "Astrid (37, Stockholm) — 'The Enterprise Modernizer'",
+        "archetype": "Staff Architect at Fintech Enterprise",
+        "goal": "Refactor legacy monolithic services into typed micro-modules safely without breaking subtle runtime dependencies.",
+        "painPoint": "Onboarding junior devs onto 500k-line repos takes 3 months; searching for symbol lineage across legacy repos is tedious.",
+        "jtbd": "When I refactor legacy modules, trace cross-repo references accurately so our team avoids regression bugs and outdated patterns.",
+        "behavior": "Runs codebase-wide indexing on private VPC clusters, enforces strict privacy modes, and uses Inline Edit for targeted refactors."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "Forking VS Code as the Ultimate Trojan Horse",
+        "insight": "By hard-forking open-source VS Code (VSCodium) rather than shipping a standard extension, Cursor bypassed VS Code's rigid extension API sandbox. This allowed them to intercept raw keypresses, render custom sub-millisecond ghost text, manipulate multi-file editor buffers, and mirror the user's extensions/keybindings in a zero-friction, one-click migration."
+      },
+      {
+        "title": "Margin Arbitrage via Hybrid Inference Routing",
+        "insight": "Cursor does not rely solely on expensive frontier APIs like Claude 3.5 Sonnet or GPT-4o. It amortizes high-cost reasoning calls by routing high-frequency completions (Cursor Tab) through custom, hyper-optimized fine-tuned smaller models hosted on dedicated clusters, maintaining gross margins while delivering sub-50ms perceived latency."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "Autonomous CI/CD & Production Observability Feedback Loop ('Cursor Closed-Loop')",
+      "tradeoffs": "Bridges the editor directly into runtime telemetry (Datadog/Sentry) and ephemeral test environments. When a staging test or production canary fails, Cursor auto-spawns an isolated background Composer branch that reproduces the stack trace, generates the regression test, writes the fix, and opens a pre-validated PR before the developer even notices the error. Risk: High compute costs, potential git state bloat, and enterprise resistance to giving code editors autonomous production telemetry write/read access."
+    },
+    "interviewCheatSheet": "Cursor won the AI coding market by prioritizing developer UX ergonomics and control-layer access over pure model ownership. By forking VS Code, they achieved zero-switching-cost onboarding and low-latency buffer control that extensions cannot match. Their long-term defensibility relies on proprietary context curation (shadow workspaces + codebase graphs) and hybrid inference routing, insulating them from commoditization by upstream frontier LLM providers."
+  },
+  // ========================================================
   // DAY 13 (2026-12-10): CURSOR
   // ========================================================
   {
