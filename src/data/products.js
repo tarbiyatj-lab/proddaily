@@ -14,6 +14,81 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 13 (2026-12-12): SHOPIFY
+  // ========================================================
+  {
+    "id": "shopify",
+    "week": 3,
+    "day": 13,
+    "releaseDate": "2026-12-12",
+    "name": "Shopify",
+    "category": "E-Commerce Operating System",
+    "badgeColor": "bg-blue-100 text-blue-800 border-blue-300",
+    "iconColor": "text-blue-600",
+    "tagline": "The multi-channel commerce engine turning independent merchants into global brands through unified primitives and frictionless payments.",
+    "heroMetric": "$235B+ Annual GMV, $7.1B FY23 Revenue (73% Merchant Solutions), and Shop Pay driving 50%+ higher checkout conversion across 150M+ buyers.",
+    "whatIsTheProduct": {
+      "summary": "Shopify is a multi-tenant cloud commerce platform that decouples complex retail infrastructure—payments, inventory, fulfillment, and storefronts—into an extensible operating system. It enables businesses from solo direct-to-consumer founders to enterprise conglomerates to launch web, social, POS, and headless commerce experiences from a single source of truth.",
+      "coreSurfaces": [
+        {
+          "name": "Shopify Checkout & Shop Pay",
+          "detail": "A hyper-optimized, high-concurrency checkout engine backed by a consumer identity network of 150M+ buyers that delivers 1-click accelerated checkout with 4x faster transaction completion."
+        },
+        {
+          "name": "Unified Merchant Admin & Inventory Ledger",
+          "detail": "Real-time multi-location inventory allocation, automated order routing, cross-channel sales consolidation (Amazon, TikTok, POS), and centralized returns management."
+        },
+        {
+          "name": "Storefront Architecture (Liquid & Oxygen/Hydrogen)",
+          "detail": "A dual-track presentation engine offering low-code theme customization via Liquid templating alongside headless React-based storefront deployment hosted on globally distributed edge nodes."
+        },
+        {
+          "name": "App Store & Platform Extensibility APIs",
+          "detail": "A curated ecosystem of 10,000+ third-party applications built on GraphQL APIs and Checkout UI extensions, allowing custom merchant workflows without fragile core code forks."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Global footprint across 175+ countries, with North America driving ~65% of GMV and rapid expansion across Western Europe, Australia, and Latin America.",
+      "motivation": "Lowering the technical friction of selling goods globally while retaining complete brand equity, customer data ownership, and pricing autonomy.",
+      "ageDistribution": "Digital-native Gen Z/Millennial founders (20–38) launching D2C brands alongside mid-market retail VPs (35–55) replatforming legacy enterprise stacks.",
+      "retentionBenchmark": "Sub-2% gross GMV merchant churn among established retailers, with ~110% net dollar retention driven by Merchant Solutions take-rate expansion."
+    },
+    "personas": [
+      {
+        "name": "Kavita (29, Austin) — 'The Scaled D2C Founder'",
+        "archetype": "High-Growth DTC Founder",
+        "goal": "Maximize checkout conversion rates and automate multi-channel fulfillment across web and social storefronts scaling past $5M ARR.",
+        "painPoint": "Legacy self-hosted plugins crashed under traffic spikes during viral product drops, leading to abandoned carts and fractured inventory counts.",
+        "jtbd": "'When my apparel collection goes viral on social media, I want the checkout to handle 10,000 concurrent carts without latency so I convert maximum buyer intent into cash.'",
+        "behavior": "Monitors real-time GMV telemetry on the mobile admin daily, runs continuous A/B tests on checkout upsells, and relies on automated supplier inventory sync."
+      },
+      {
+        "name": "Julian (44, Manchester) — 'The Omnichannel Retail Director'",
+        "archetype": "Mid-Market Enterprise Operator",
+        "goal": "Synchronize physical retail POS across 12 brick-and-mortar storefronts with online operations without maintaining an expensive custom ERP.",
+        "painPoint": "Disparate in-store point-of-sale hardware and online catalog databases caused 48-hour inventory reconciliation delays and stockouts.",
+        "jtbd": "'When a customer buys online and returns in-store, I want our inventory and payment ledger to update instantaneously across all channels so we prevent double-selling.'",
+        "behavior": "Configures POS terminal hardware profiles, manages B2B wholesale price sheets, and reviews automated financial reconciliation reports weekly."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "The SaaS-to-Fintech Take-Rate Flywheel",
+        "insight": "Shopify intentionally prices core SaaS subscriptions at near-utility margins ($39–$399/month) to drive low-friction merchant acquisition. Over 70% of company revenues come from Merchant Solutions—a variable monetization model taxing payments (Shopify Payments), working capital advances (Shopify Capital), and shipping labels. Shopify's economic health scales with merchant volume rather than seat counts."
+      },
+      {
+        "title": "Shop Pay as a Federated Identity Network",
+        "insight": "By quietly turning its checkout into a cross-merchant identity layer (Shop Pay), Shopify solved independent e-commerce's primary disadvantage against Amazon: guest checkout friction. With 150M+ pre-saved credit cards and shipping profiles across the web, individual niche boutiques collectively match Amazon's 1-click frictionless convenience without giving up their customer relationships."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "Autonomous Commerce Orchestrator ('Shopify Autopilot'): An agentic AI workflow layer natively embedded in the inventory ledger that autonomously rebalances ad spend across Google/Meta based on real-time SKU margin, dynamically computes price elasticity during demand shifts, and issues programmatic purchase orders to suppliers before stockouts occur.",
+      "tradeoffs": "Automated replenishment and pricing adjustments create substantial financial liability if algorithms misinterpret temporary macroeconomic dips, risking merchant inventory over-commitment and severe trust erosion."
+    },
+    "interviewCheatSheet": "Shopify wins by commoditizing the infrastructure of multi-channel commerce while capturing upside through an integrated fintech take-rate layer. Its core structural moat is not website hosting, but the Shop Pay consumer identity graph and a two-sided app ecosystem that neutralize Amazon's operational scale for independent merchants."
+  },
+  // ========================================================
   // DAY 13 (2026-12-11): CURSOR
   // ========================================================
   {
