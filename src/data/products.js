@@ -14,6 +14,81 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 13 (2026-12-13): RIPPLING
+  // ========================================================
+  {
+    "id": "rippling",
+    "week": 3,
+    "day": 13,
+    "releaseDate": "2026-12-13",
+    "name": "Rippling",
+    "category": "Compound Workforce SaaS",
+    "badgeColor": "bg-blue-100 text-blue-800 border-blue-300",
+    "iconColor": "text-blue-600",
+    "tagline": "The unified workforce platform consolidating HR, IT, and Finance on top of a single, universal employee graph.",
+    "heroMetric": "$350M+ ARR, >130% Net Revenue Retention (NRR), and a $13.5B valuation",
+    "whatIsTheProduct": {
+      "summary": "Rippling is an enterprise workforce operating system that eliminates point-solution fragmentation by executing HR, IT, and Finance workflows against a shared, canonical employee graph. Instead of maintaining discrete user directories across identity providers, payroll software, and device managers, Rippling propagates lifecycle state changes instantly across all corporate infrastructure.",
+      "coreSurfaces": [
+        {
+          "name": "Unified Employee Graph (Canonical Object Model)",
+          "detail": "The foundational data layer modeling employees not as static payroll entries, but as relational entities with linked attributes (device, role, manager, app permissions, credit limit) that automatically drive system states."
+        },
+        {
+          "name": "Workflow Studio (Super-Rules Engine)",
+          "detail": "A visual low-code automation builder enabling cross-functional trigger-action workflows across disparate enterprise apps (e.g., automatically lock Jira access, ship a replacement laptop, and adjust tax withholding upon an international relocation)."
+        },
+        {
+          "name": "Zero-Touch IT & Device Management",
+          "detail": "A native hardware procurement and MDM surface that configures, encrypts, and ships corporate laptops directly to employees globally, paired with automated app provisioning via SAML/SCIM."
+        },
+        {
+          "name": "Global Payroll & Unified General Ledger",
+          "detail": "A multi-currency global payroll processor that automatically ingests time-tracking, expense reimbursements, and benefits deductions to calculate net pay and auto-sync line items to ERP systems without CSV reconciliations."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Primary: North America (US/Canada); High-growth: UK, EU, and APAC distributed tech/remote hubs.",
+      "motivation": "CFO and COO mandate to consolidate redundant software licenses, automate compliance, and eliminate cross-departmental administrative handoffs.",
+      "ageDistribution": "B2B Buyers: Founders, VP/Directors of People, IT, and Finance aged 28–52 managing 25 to 5,000 employees.",
+      "retentionBenchmark": ">130% Net Revenue Retention (NRR) anchored by an average of 5+ SKUs adopted per customer and near-zero voluntary churn once IT/Payroll are intertwined."
+    },
+    "personas": [
+      {
+        "name": "Maya (37, San Francisco) — 'The Scaling Head of People'",
+        "archetype": "Mid-Market People Executive",
+        "goal": "Scale the organization internationally while ensuring payroll, equity, and local labor law compliance remain automated.",
+        "painPoint": "Operating across 6 fragmented tools (Gusto, Deel, Culture Amp, Lattice, spreadsheets), resulting in payroll sync errors and delayed onboardings.",
+        "jtbd": "'When we issue an offer letter anywhere in the world, I need their identity, equipment, and compliant payroll configured within minutes so my team never touches manual onboarding spreadsheets.'",
+        "behavior": "Daily check-ins on onboarding funnels, automated compliance document verifications, and bi-weekly payroll approval workflows."
+      },
+      {
+        "name": "Jason (42, Austin) — 'The Friction-Fatigued VP of IT'",
+        "archetype": "Enterprise IT Director",
+        "goal": "Enforce absolute zero-trust device security and instant offboarding to protect IP and meet SOC 2 criteria.",
+        "painPoint": "Offboarding lag where former staff retained access to GitHub, Slack, and Google Workspace hours after HR notification due to communication silos.",
+        "jtbd": "'When HR terminates an employee in the system, I need their laptop remotely wiped and all SSO tokens instantly revoked without manual intervention.'",
+        "behavior": "Weekly identity log reviews, zero-touch hardware inventory management, and automated MDM compliance auditing."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "The Compound Startup Thesis vs. Point-Solution Best-of-Breed",
+        "insight": "Conventional SaaS wisdom advises building a 10x point solution (e.g., Gusto for payroll, Jamf for MDM, Brex for spend). Rippling challenges this by building a 'compound startup' where each individual product may match 85% of a specialist competitor's features, but becomes 10x more valuable because it shares the same canonical database. The buyer eliminates integration debt, multi-vendor contract negotiations, and synchronization lag, yielding structural price-to-value dominance."
+      },
+      {
+        "title": "The HRIS as the Ultimate Upstream Control Plane",
+        "insight": "In enterprise architectures, the single source of truth for an employee's organizational lifecycle is HR. By controlling this root authority, Rippling owns the primary distribution vector for downstream IT and Finance products. Standalone identity or expense tools must continuously poll the HRIS; Rippling naturally executes downstream actions (provisioning cards, revoking tokens, assigning assets) instantaneously as native database state changes."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "The Autonomous Workforce Simulator & Algorithmic Labor Arbitrage Engine. Transform the employee graph from an administrative system of record into a forward-looking headcount optimization engine. By ingesting productivity telemetry, global talent pricing, and cross-departmental burn, Rippling could proactively suggest: 'Shifting your next 15 backend engineering hires from the US to Poland will save $1.4M ARR and increase sprint velocity by 12% with zero impact on core hours.' With one click, the system auto-creates localized legal requisitions, benefits structures, compensation bands, and hardware delivery queues.",
+      "tradeoffs": "Pushes Rippling into strategic FP&A and workforce planning, risking channel conflict with enterprise ERPs and board-level BI tools; algorithmic labor recommendations also introduce sensitivity around HR ethics and team morale."
+    },
+    "interviewCheatSheet": "Rippling exemplifies the 'compound startup' playbook: anchoring to the foundational employee graph to deliver HR, IT, and Finance as interconnected applications rather than siloed point solutions. In an interview, highlight how owning the primary source of employee truth generates negative churn, lowers marginal customer acquisition costs across new SKUs, and creates architectural switching barriers that point solutions cannot replicate."
+  },
+  // ========================================================
   // DAY 13 (2026-12-12): SHOPIFY
   // ========================================================
   {
