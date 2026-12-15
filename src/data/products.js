@@ -14,6 +14,81 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 13 (2026-12-15): CURSOR
+  // ========================================================
+  {
+    "id": "cursor",
+    "week": 3,
+    "day": 13,
+    "releaseDate": "2026-12-15",
+    "name": "Cursor",
+    "category": "AI Developer Platform",
+    "badgeColor": "bg-blue-100 text-blue-800 border-blue-300",
+    "iconColor": "text-blue-600",
+    "tagline": "A native fork of VS Code transforming software engineering through predictive, repository-wide intelligence.",
+    "heroMetric": "$50M+ ARR run-rate within 18 months of launch; >80% Day-30 retention among paying engineering cohorts.",
+    "whatIsTheProduct": {
+      "summary": "Cursor is an AI-first Integrated Development Environment (IDE) built as a native downstream fork of VS Code. It pairs deep semantic repository indexing with low-latency LLM orchestration to enable codebase-wide context ingestion, multi-file speculative generation, and autonomous terminal execution.",
+      "coreSurfaces": [
+        {
+          "name": "Composer (`Cmd+I`)",
+          "detail": "A multi-file canvas orchestrating autonomous code modifications across directories with speculative unified diff previews and automated rollback buffers."
+        },
+        {
+          "name": "Semantic Context Engine (`@` Mentions & Merkle Indexing)",
+          "detail": "Local-remote hybrid embedding pipeline that synchronizes ASTs and vector indexes via local Merkle trees, allowing explicit scoping through `@Files`, `@Code`, `@Docs`, and `@Web`."
+        },
+        {
+          "name": "Copilot++ (Inline Speculative Autocomplete)",
+          "detail": "Custom-trained low-latency model that predicts cursor positioning and multi-token edits, anticipating developer intent based on recent edits and cross-file changes."
+        },
+        {
+          "name": "Terminal & Agentic Fix Loop",
+          "detail": "Embedded execution agent that captures compiler diagnostics, runtime stack traces, and linter errors to self-correct code in a closed headless loop."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Global (60% North America, 25% Western Europe & UK, 15% APAC & LATAM).",
+      "motivation": "Maximizing code velocity, reducing mental overhead on boilerplate, and navigating complex unfamiliar codebases instantly.",
+      "ageDistribution": "22–45 years old; skewing toward full-stack engineers, startup CTOs, and AI native builders.",
+      "retentionBenchmark": ">75% month-over-month enterprise seat retention; 125%+ Net Revenue Retention (NRR) driven by bottom-up engineering adoption."
+    },
+    "personas": [
+      {
+        "name": "Siddharth (27, San Francisco) — 'The 10x Ship Machine'",
+        "archetype": "Seed-Stage Technical Co-founder",
+        "goal": "Ship 5 production-grade feature releases weekly without hiring additional backend engineers.",
+        "painPoint": "Context-switching between IDE, Claude/ChatGPT browser tabs, and manual copy-pasting of multi-file diffs.",
+        "jtbd": "When I build greenfield features across frontend and backend, help me write, test, and refactor across 10 files simultaneously so I can launch before our runway burns out.",
+        "behavior": "Operates exclusively in Composer (`Cmd+I`) 6–8 hours daily; relies heavily on Copilot++ for cross-file schema mutations."
+      },
+      {
+        "name": "Evelyn (38, London) — 'The Legacy Codebase Caretaker'",
+        "archetype": "Principal Enterprise Architect",
+        "goal": "Modernize and untangle a 7-year-old microservices monorepo safely without breaking production contracts.",
+        "painPoint": "Understanding undocumented internal APIs, edge cases, and cross-repo dependency trees requires hours of manual code tracing.",
+        "jtbd": "When I need to migrate an obsolete payments service, accurately map out downstream dependencies and suggest atomic diffs so our core revenue path experiences zero regression.",
+        "behavior": "Uses `@Codebase` search to trace contract violations and leverages Cursor's Terminal Fix loop to resolve complex dependency lockouts."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "The Strategic Wedge of the Native VS Code Fork",
+        "insight": "By forking VS Code instead of building a shallow extension like GitHub Copilot, Cursor captures control of the rendering pipeline, keyboard focus, and low-level text buffers. This architectural freedom allows them to build custom multi-line ghost text, split-diff UI, and deep background indexing that extension APIs explicitly disallow."
+      },
+      {
+        "title": "Compute Arbitrage and Latency Layering",
+        "insight": "Cursor avoids unit economics collapse by tiering compute: sub-50ms lightweight speculative models handle inline completions, while heavy frontier reasoning models (e.g., Claude 3.5 Sonnet) are reserved for explicit agentic triggers (`Cmd+K`/Composer). This creates a defensible performance moat that delivers perceived instantaneity alongside deep reasoning."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "Autonomous Background Regression Sandbox & Synthetic Verification Agent",
+      "tradeoffs": "Evolve Composer from an interactive co-pilot into an autonomous background worker that forks the local dev environment, provisions a lightweight ephemeral container, executes tests, and verifies visual changes before surfacing a verified green PR. The critical risks are heavy local/cloud resource consumption, sandbox drift from production environments, and developer distrust of unmonitored background agent actions."
+    },
+    "interviewCheatSheet": "Cursor wins not through frontier foundation model ownership, but by orchestrating the end-to-end developer context loop inside a native fork of VS Code. Its defensibility stems from high UX switching costs (extensions, keybindings, custom workflows), superior index latency via local-remote hybrid retrieval, and aggressive bottom-up PLG monetization converting individual software engineers into enterprise-wide seat mandates."
+  },
+  // ========================================================
   // DAY 13 (2026-12-13): RIPPLING
   // ========================================================
   {
