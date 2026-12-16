@@ -22,6 +22,81 @@ export const ALL_CURRICULUM_PRODUCTS = [
     "day": 13,
     "releaseDate": "2026-12-16",
     "name": "Cursor",
+    "category": "Developer Tools & AI Infrastructure",
+    "badgeColor": "bg-blue-100 text-blue-800 border-blue-300",
+    "iconColor": "text-blue-600",
+    "tagline": "The AI-native fork of VS Code transforming code editing from reactive typing to proactive multi-file orchestration and speculative generation.",
+    "heroMetric": "$100M+ ARR achieved in under 24 months, 40,000+ paying teams, and ~68% DAU/MAU daily engagement ratio.",
+    "whatIsTheProduct": {
+      "summary": "Cursor is an AI-first integrated development environment (IDE) built as a fork of VS Code. It combines background repository indexing, speculative multi-token diff prediction, and deep context injection to automate multi-file refactoring, debugging, and code generation within existing developer extension ecosystems.",
+      "coreSurfaces": [
+        {
+          "name": "Cmd+K In-Line Generator & Speculative Diff",
+          "detail": "In-place cursor prompt enabling natural language edits that stream syntax-validated diffs directly into the editor buffer without context switching."
+        },
+        {
+          "name": "Composer (Multi-File Orchestration Canvas)",
+          "detail": "Multi-agent floating interface that plans, executes, and coordinates synchronized code modifications across entire repository trees using semantic dependency maps."
+        },
+        {
+          "name": "Codebase Vector Indexing & Semantic Retrieval",
+          "detail": "Merkle-tree tracking coupled with local chunk embeddings and AST parsers to inject repository-wide context into LLM prompts with sub-second retrieval."
+        },
+        {
+          "name": "Cursor Tab (Next-Action Autocomplete)",
+          "detail": "Custom fine-tuned speculative model predicting whole-line completions, cursor jumps, and multi-location edits before the developer manually triggers them."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Global engineering hubs: US (42%), Western Europe (26%), APAC/India (22%), LatAm/Other (10%).",
+      "motivation": "Eliminating boilerplate generation, API documentation lookup, and tedious cross-file refactoring to compress shipping cycles.",
+      "ageDistribution": "22–45 software engineers, tech leads, engineering managers, and technical founders.",
+      "retentionBenchmark": ">80% gross 12-month logo retention and >140% net revenue retention (NRR) driven by bottom-up seat expansion."
+    },
+    "personas": [
+      {
+        "name": "Julian (29, San Francisco) — 'The High-Velocity Founder-Engineer'",
+        "archetype": "Full-Stack Founding Engineer",
+        "goal": "Ship 3-5 production micro-features daily without spending hours reading external library docs or writing boilerplate CRUD.",
+        "painPoint": "Traditional extensions provide brittle, single-line suggestions lacking awareness of newly created database schemas and utility files.",
+        "jtbd": "'When I describe an end-to-end user flow, I want Cursor to generate the database migration, API route, and frontend UI components simultaneously so I can test and ship immediately.'",
+        "behavior": "6-8 hours daily in IDE, runs Composer 25+ times a day, relies heavily on Cursor Tab across TypeScript and Python repos."
+      },
+      {
+        "name": "Ananya (37, Bangalore) — 'The Enterprise Platform Architect'",
+        "archetype": "Staff Software Engineer / Architecture Lead",
+        "goal": "Modernize legacy distributed monorepos while ensuring codebase security, standard coding conventions, and zero hallucinated API calls.",
+        "painPoint": "Developers on her team waste days tracing through circular dependencies and fragmented microservice boundaries across 2M+ lines of code.",
+        "jtbd": "'When navigating unfamiliar monorepo architectures, I want semantic retrieval to pull exact interface definitions and past PR patterns so my team avoids regression bugs.'",
+        "behavior": "3-4 hours daily, relies on @Docs indexing, codebase semantic search, and custom .cursorrules to enforce enterprise architectural guardrails."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "The Hard-Fork Wedge vs. Extension Sandbox Trap",
+        "insight": "By hard-forking VS Code rather than building an extension like GitHub Copilot, Cursor captured total sovereignty over UI primitives: custom ghost-text multi-line diffs, bespoke keybindings, custom terminal IPC, and low-latency buffer control that VS Code's extension API intentionally sandboxes. This enabled a sub-100ms UX feedback loop that traditional plugins cannot replicate."
+      },
+      {
+        "title": "Model Arbitrage & Prompt Optimization as a Margin Moat",
+        "insight": "Cursor commoditizes model providers (Anthropic, OpenAI, custom fine-tunes) through intelligent prompt compression, reranking, and dynamic model routing. By treating frontier models as fungible compute while monetizing developer workflow habits and indexed local state, Cursor preserves gross margins against soaring inference tokens."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "Autonomous Headless PR Agent & Continuous Shadow Sandbox: Transition Cursor from an active editor assist into a background worker that runs localized headless containers, validates test suites against pending Jira/Linear tasks, and proactively generates self-healing PRs while engineers sleep.",
+      "tradeoffs": "Massive compute overhead to spin up isolated container runtimes, heightened risk of compounding silent logic hallucinations, and developer trust erosion if automated branches create merge conflicts or noisy PR queues."
+    },
+    "interviewCheatSheet": "Cursor won developer mindshare by rejecting the plugin sandbox and hard-forking VS Code to control the render loop, speculative edits, and repo-wide semantic indexing. Its moat is not underlying LLM weights, but the localized context graph, muscle memory around Composer workflows, and near-zero switching cost for existing VS Code users."
+  },
+  // ========================================================
+  // DAY 13 (2026-12-16): CURSOR
+  // ========================================================
+  {
+    "id": "cursor",
+    "week": 3,
+    "day": 13,
+    "releaseDate": "2026-12-16",
+    "name": "Cursor",
     "category": "AI-Native Developer Tools",
     "badgeColor": "bg-blue-100 text-blue-800 border-blue-300",
     "iconColor": "text-blue-600",
