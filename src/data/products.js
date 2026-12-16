@@ -14,6 +14,81 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 13 (2026-12-16): CURSOR
+  // ========================================================
+  {
+    "id": "cursor",
+    "week": 3,
+    "day": 13,
+    "releaseDate": "2026-12-16",
+    "name": "Cursor",
+    "category": "AI-Native Developer Tools",
+    "badgeColor": "bg-blue-100 text-blue-800 border-blue-300",
+    "iconColor": "text-blue-600",
+    "tagline": "An AI-first IDE fork of VS Code that integrates codebase-wide context, multi-file code generation, and low-latency autocomplete directly into developer workflows.",
+    "heroMetric": "$100M+ ARR trajectory, 40,000+ enterprise teams, >75% weekly active developer retention",
+    "whatIsTheProduct": {
+      "summary": "Cursor is an AI-native code editor engineered on top of a modified VS Code fork, designed around deep neural code interaction. Rather than acting as a simple extension sidebar, Cursor re-architects the editor runtime to support multi-file agentic code generation (Composer), local vector indexing for repo-wide context retrieval, and speculative multi-line tab completions.",
+      "coreSurfaces": [
+        {
+          "name": "Cursor Tab (Speculative Autocomplete)",
+          "detail": "Custom low-latency model predicting multi-line diffs and cursor position jumps based on recent edit history and real-time context."
+        },
+        {
+          "name": "Composer (Multi-File Agentic Editing)",
+          "detail": "An agentic workspace interface capable of generating, refactoring, and orchestrating code changes across dozens of files simultaneously using high-reasoning LLMs."
+        },
+        {
+          "name": "Codebase Indexing & Semantic Search",
+          "detail": "Background local vector store pipeline that indexes repositories via chunked embeddings to dynamically inject targeted context into LLM prompts."
+        },
+        {
+          "name": "Inline Chat & Context Referencing (`Cmd+K` / `Cmd+L`)",
+          "detail": "Side panel and inline modal featuring direct symbol referencing (`@Files`, `@Docs`, `@Web`, `@Git`) for interactive code generation and debugging."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Global reach centered in North America, Western Europe, Japan, and remote engineering hubs",
+      "motivation": "Eliminating manual boilerplate, accelerating multi-file refactoring, and navigating complex codebases faster",
+      "ageDistribution": "22–45 years old; professional software engineers, staff/principal architects, and technical founders",
+      "retentionBenchmark": ">70% 6-month developer retention; strong bottom-up organic enterprise adoption"
+    },
+    "personas": [
+      {
+        "name": "Alex (28, San Francisco) — 'The Speed-Obsessed Full-Stack Engineer'",
+        "archetype": "Senior IC Software Engineer",
+        "goal": "Ship complex product features 3x faster without dropping code quality standards.",
+        "painPoint": "Context switching between standard autocomplete extensions and web LLMs, then manually applying multi-file edits.",
+        "jtbd": "'When building a feature spanning multiple components, I want the editor to understand our whole codebase architecture and apply multi-file changes natively so I can focus on system logic.'",
+        "behavior": "Uses Cursor 6+ hours daily; heavily relies on Composer (`Cmd+I`) for feature scaffolding and Cursor Tab for flow-state inline completions."
+      },
+      {
+        "name": "Maya (35, London) — 'The Engineering Lead & Tech Architect'",
+        "archetype": "Tech Lead / Staff Engineer",
+        "goal": "Accelerate onboarding for new engineers and maintain architectural consistency across microservices.",
+        "painPoint": "Engineers wasting hours tracing obscure internal abstractions and framework patterns in legacy repositories.",
+        "jtbd": "'When onboarding developers to legacy codebases, I want an assistant grounded strictly in our repository history so engineers can self-serve architecture questions.'",
+        "behavior": "Manages enterprise team seats, configures shared repo indexing rules, and uses Inline Chat to audit AI-generated diffs during code reviews."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "The VS Code Fork Strategy as an Integration Moat",
+        "insight": "By maintaining an open-source fork of VS Code rather than building a standard extension, Cursor controls low-level editor UI primitives. This enables custom diff rendering, multi-cursor jumps, and deep keybinding hooks that traditional extension APIs cannot support."
+      },
+      {
+        "title": "Model-Agnostic Arbitrage vs. Specialized In-House Fine-Tuning",
+        "insight": "Cursor pairs in-house fine-tuned models for ultra-low latency autocomplete (Cursor Tab) with state-of-the-art frontier models (Claude 3.5 Sonnet, GPT-4o) for complex multi-file reasoning. This hybrid approach optimizes unit economics while avoiding lock-in to a single AI provider."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "Autonomous Background CI/CD Self-Healing Agent: Expand Cursor beyond the active edit window into a headless local background daemon that intercepts failing unit test runs and build errors, automatically generates fix branches with inline test coverage, and presents ready-to-merge pull requests to the engineer.",
+      "tradeoffs": "Increases background compute costs significantly, risks creating notification noise if suggestions trigger on transient build failures, and requires strict local sandbox controls to prevent unsafe automated code execution."
+    },
+    "interviewCheatSheet": "Cursor captures market share by leveraging a full IDE fork strategy, unlocking UI-level product capabilities (like Composer multi-file editing) that extension-based competitors cannot replicate. Its business model relies on a tiered SaaS seat model paired with usage-based API metering for frontier LLM models. Its core moat stems from fast editor-level UX control combined with background codebase indexing, though it faces long-term ecosystem risk from Microsoft updating VS Code extension capabilities."
+  },
+  // ========================================================
   // DAY 13 (2026-12-15): CURSOR
   // ========================================================
   {
