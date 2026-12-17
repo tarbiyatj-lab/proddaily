@@ -14,6 +14,81 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 13 (2026-12-17): CURSOR
+  // ========================================================
+  {
+    "id": "cursor",
+    "week": 3,
+    "day": 13,
+    "releaseDate": "2026-12-17",
+    "name": "Cursor",
+    "category": "Developer Tools & AI IDE",
+    "badgeColor": "bg-blue-100 text-blue-800 border-blue-300",
+    "iconColor": "text-blue-600",
+    "tagline": "A native VS Code fork rebuilt from the ground up to weave frontier LLMs seamlessly into whole-repo software engineering.",
+    "heroMetric": "$100M+ ARR in under 18 months; >500k active developers; ~90% day-30 power-user retention among software engineers",
+    "whatIsTheProduct": {
+      "summary": "Cursor is an AI-first Integrated Development Environment (IDE) built as a hard fork of Microsoft's open-source VS Code. It bridges client-side code editing with high-throughput cloud inference by continuously indexing local repositories into lightweight vector and AST embeddings, enabling context-aware multi-file generation, predictive edits, and natural language terminal execution.",
+      "coreSurfaces": [
+        {
+          "name": "Composer (`Cmd+I` Multi-File Canvas)",
+          "detail": "An agentic workspace that drafts, navigates, and modifies dozens of files simultaneously across the codebase, presenting speculative unified diffs that users can review and selectively accept or reject."
+        },
+        {
+          "name": "Cursor Tab (Speculative Next-Action Auto-Complete)",
+          "detail": "A custom fine-tuned model running low-latency speculative decoding that predicts multi-line edits, refactors, and cursor position jumps before the developer types."
+        },
+        {
+          "name": "Repo-Wide Context Engine (`@codebase` Indexing)",
+          "detail": "A hybrid local-remote indexing engine combining Tree-sitter AST parsing, ripgrep semantic indexing, and embedding retrieval to automatically assemble the precise context window for any complex prompt."
+        },
+        {
+          "name": "Terminal & AI Debugger Handshake",
+          "detail": "Direct integration into the integrated shell that listens for stack traces, parse errors, and failed unit tests, exposing a single-click loop to patch broken logic without context switching."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Global developer hubs; strong concentration in North America, Western Europe, Japan, and India",
+      "motivation": "Compress iteration velocity, eliminate boilerplate, and navigate unfamiliar enterprise monoliths or bleeding-edge frameworks effortlessly",
+      "ageDistribution": "22–45 years old (professional software engineers, founders, systems architects, and technical PMs)",
+      "retentionBenchmark": "135%+ Net Revenue Retention driven by individual bottom-up adoption converting into enterprise seat-tier upgrades"
+    },
+    "personas": [
+      {
+        "name": "Tariq (27, San Francisco) — 'The Speedrunner Founder'",
+        "archetype": "Early-Stage Startup CTO",
+        "goal": "Ship production-grade features across frontend, backend, and infrastructure solo in hours instead of weeks.",
+        "painPoint": "Pasting code between browser-based ChatGPT and VS Code breaks context, introduces hallucinated imports, and creates massive manual merge fatigue.",
+        "jtbd": "When building an end-to-end full-stack feature from scratch, I want the IDE to understand my entire schema and auth setup, so I can scaffold working endpoints without context switching.",
+        "behavior": "Spends 40+ hours/week in Cursor; triggers Composer (`Cmd+I`) 50+ times a day and accepts >70% of suggested multi-line edits."
+      },
+      {
+        "name": "Ananya (34, London) — 'The Monolith Architect'",
+        "archetype": "Staff Infrastructure Engineer",
+        "goal": "Refactor legacy microservices and migrate typed interfaces across a massive multi-repo without introducing subtle runtime bugs.",
+        "painPoint": "Standard autocomplete tools lack semantic knowledge of external dependencies and type definitions across deep directory trees.",
+        "jtbd": "When refactoring a central RPC interface, I want the system to locate and update every downstream consumer cleanly, so I don't trigger broken builds across the CI pipeline.",
+        "behavior": "Relies heavily on `@codebase` and `@docs` semantic indexing to audit PRs, write integration tests, and convert boilerplate legacy services."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "The Upstream Fork Arbitrage & Migration Zero-Friction",
+        "insight": "By hard-forking VS Code rather than building an extension, Cursor bypasses Microsoft's strict UI extension API constraints (e.g., custom inline diff widgets, sub-token tab renderers), while maintaining 100% binary compatibility with the VS Code extension marketplace, keybindings, and settings—reducing switching cost to an instant 30-second one-click import."
+      },
+      {
+        "title": "Margin Squeeze vs. Compute Blended Routing",
+        "insight": "Power users consuming frontier models (Claude 3.5 Sonnet, GPT-4o) via fixed-rate $20/month subscriptions pose negative unit economics. Cursor defends gross margins via an intelligent model-routing layer: offloading low-latency micro-edits to proprietary fine-tuned smaller models (Cursor Tab) while reserving expensive frontier calls for deliberate Composer invocations."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "Autonomous CI/CD Shadow Agent & Sandbox Runtime: Evolve Cursor from a client-side copilot into an asynchronous background collaborator that runs in isolated cloud micro-containers, self-executing test suites, fixing lint failures, and submitting verified PRs while the developer is away.",
+      "tradeoffs": "Massive compute cost spikes per user; potential enterprise resistance regarding IP egress and security boundary violations when spinning up untrusted cloud runtime environments."
+    },
+    "interviewCheatSheet": "Cursor wins not via proprietary frontier foundational models, but through proprietary context engineering, ergonomic UI hooks impossible via VS Code extensions, and extreme latency optimization. Its wedge is bottom-up developer love with zero switching friction, converting individual Pro subscriptions into seat-licensed enterprise ARR before Microsoft or GitHub can unbundle them."
+  },
+  // ========================================================
   // DAY 13 (2026-12-16): CURSOR
   // ========================================================
   {
