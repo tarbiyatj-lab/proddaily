@@ -14,6 +14,81 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 13 (2026-12-18): CURSOR
+  // ========================================================
+  {
+    "id": "cursor",
+    "week": 3,
+    "day": 13,
+    "releaseDate": "2026-12-18",
+    "name": "Cursor",
+    "category": "AI Developer Environment & Code Generation",
+    "badgeColor": "bg-blue-100 text-blue-800 border-blue-300",
+    "iconColor": "text-blue-600",
+    "tagline": "An AI-first code editor designed from the ground up for agentic multi-file reasoning, instant codebase indexing, and natural language software engineering.",
+    "heroMetric": "Scaled from $4M to $100M+ ARR in under 12 months with >65% D1/D30 engineer retention and over 30% of codebases generated autonomously via Composer.",
+    "whatIsTheProduct": {
+      "summary": "Cursor is an AI-native integrated development environment (IDE) hard-forked from Microsoft VS Code. It merges cutting-edge large language models with deep codebase-wide semantic indexing and speculative multi-file editing to transform developers from manual keystroke typists into system orchestrators.",
+      "coreSurfaces": [
+        {
+          "name": "Composer (`Cmd+I` Agentic Multi-File Architecture)",
+          "detail": "An agentic workspace that plans, executes, and renders parallel code modifications across dozens of files simultaneously, featuring native visual diffs and one-click atomic acceptance or rollback."
+        },
+        {
+          "name": "Semantic Codebase Indexing & Hybrid Retrieval",
+          "detail": "A custom retrieval pipeline combining Tree-sitter AST parsing, local vector embeddings, and BM25 lexical search to automatically pack high-signal repo context into LLM context windows."
+        },
+        {
+          "name": "Targeted Inline Edit (`Cmd+K`) & Diagnostic Chat",
+          "detail": "In-place generational code rewriting directly within the active buffer that ingests compiler errors, linter output, and visual selections with zero context switching."
+        },
+        {
+          "name": "Terminal & Shadow Execution Loop",
+          "detail": "Integrated command execution that autonomously runs shell scripts, captures runtime stack traces or failing test suites, and immediately feeds them back into the model for closed-loop self-healing."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Global footprint led by US (45%), Europe (25%), APAC (20%), and Latin America (10%), heavily concentrated in startup hubs and frontier tech clusters.",
+      "motivation": "Compressing software delivery cycles, eliminating boilerplate fatigue, and maintaining cognitive flow when navigating unfamiliar or sprawling monorepos.",
+      "ageDistribution": "Software engineers, tech leads, and founders primarily aged 22-42 across fast-moving startups and tier-one tech firms.",
+      "retentionBenchmark": "Industry-leading developer tool benchmark: >130% Net Revenue Retention (NRR) driven by bottom-up organic developer advocacy and seat expansion."
+    },
+    "personas": [
+      {
+        "name": "Julian (29, San Francisco) — 'The 10x Full-Stack Lead'",
+        "archetype": "High-Velocity Startup Engineer",
+        "goal": "Ship multi-layered full-stack features end-to-end within hours without context switching into documentation.",
+        "painPoint": "Vanilla VS Code with disparate Copilot extensions felt sluggish, had no codebase-wide file awareness, and required tedious copy-pasting of compiler errors.",
+        "jtbd": "When I am building a full-stack feature from scratch, I want the editor to scaffold the schema, API routes, and frontend state together, so I can review architectural intent rather than type repetitive syntax.",
+        "behavior": "Spends 40+ hours/week in Cursor; triggers Composer (`Cmd+I`) 40-70 times daily and executes terminal diagnostics through AI prompts."
+      },
+      {
+        "name": "Priya (37, London) — 'The Complex Systems Architect'",
+        "archetype": "Staff Infrastructure & Platform Engineer",
+        "goal": "Safely refactor legacy enterprise services across hundreds of interconnected microservices while maintaining strict type safety.",
+        "painPoint": "Navigating opaque dependency trees meant hours of manual grepping and brittle regex find-and-replace passes prone to silent regressions.",
+        "jtbd": "When refactoring distributed service contracts, I want semantic retrieval to isolate every impacted downstream call site, so I can execute high-confidence cross-repo migrations without breaking production.",
+        "behavior": "Uses @codebase and @docs indexing constantly; conducts multi-file code reviews with side-by-side diff confirmation twice daily."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "The Hard-Fork Wedge vs. The Extension Trap",
+        "insight": "By forking VS Code instead of building a plugin, Cursor achieved total control over the GUI render loop, AST tracking, and keystroke dispatching. This architectural decision unlocked low-latency multi-file diff previews and inline UI injection that GitHub Copilot was fundamentally constrained from rendering within VS Code's constrained extension API sandbox."
+      },
+      {
+        "title": "Model-Agnostic Arbitrage & Context Engine as the True Moat",
+        "insight": "Cursor avoids downstream LLM commoditization by acting as an intelligent routing and prompt-compaction layer (using Sonnet, GPT-4o, and custom fine-tunes interchangeably). Their durable IP is not the foundational model weights, but the real-time context ingestion engine—dynamic symbol graph extraction, shadow workspace execution, and prompt caching that minimizes token latency."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "Autonomous Cloud Shadow-Worker: Transition Cursor from an interactive local editor into an asynchronous 24/7 engineering peer. Developers tag Cursor in Slack, Linear, or GitHub issues; a sandboxed headless cloud environment spins up, reproduces the issue via containerized tests, drafts the multi-file PR with verifiable green CI, and presents an interactive diff checkpoint right inside Cursor when the engineer starts their morning.",
+      "tradeoffs": "Severe token and compute burn on non-deterministic failure loops, enterprise friction around executing untrusted arbitrary code in headless cloud runners, and risk of degrading code quality with 'AI slop' PR spam if confidence scoring is not impeccably calibrated."
+    },
+    "interviewCheatSheet": "Cursor defeated incumbent developer tooling by rejecting the superficial extension paradigm in favor of an uncompromising hard-fork of VS Code, unblocking high-throughput multi-file agentic interactions (Composer). Their true defensibility lies not in LLM intelligence, but in deep proprietary context-engine retrieval and unseating the developer's default muscle memory. To win long-term against Microsoft's distribution muscle, Cursor must expand from synchronous keystroke acceleration into asynchronous cloud-native agentic task completion."
+  },
+  // ========================================================
   // DAY 13 (2026-12-17): CURSOR
   // ========================================================
   {
