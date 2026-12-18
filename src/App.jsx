@@ -6,7 +6,13 @@ import ProductVault from './components/ProductVault';
 import CustomTeardownModal from './components/CustomTeardownModal';
 import ReminderModal from './components/ReminderModal';
 import PRDViewer from './components/PRDViewer';
-import { SEED_PRODUCTS, WEEKLY_QUIZZES, getAvailableCurriculumProducts } from './data/products';
+import {
+  SEED_PRODUCTS,
+  WEEKLY_QUIZZES,
+  CURRICULUM_SCHEMA_VERSION,
+  normalizeProductBrand,
+  getAvailableCurriculumProducts
+} from './data/products';
 import { generateDeepTeardown } from './data/productIntelligence';
 import { sendTestNotification } from './utils/notifications';
 
@@ -14,14 +20,21 @@ export default function App() {
   const [currentTab, setCurrentTab] = useState('daily');
   const [products, setProducts] = useState(() => {
     const available = getAvailableCurriculumProducts();
+    const savedSchema = localStorage.getItem('proddaily_schema_version');
     const saved = localStorage.getItem('proddaily_products');
+
+    if (savedSchema !== CURRICULUM_SCHEMA_VERSION) {
+      localStorage.setItem('proddaily_schema_version', CURRICULUM_SCHEMA_VERSION);
+      localStorage.setItem('proddaily_current_idx', '0');
+    }
+
     if (!saved) return available;
     try {
       const parsed = JSON.parse(saved);
+      const seenBrands = new Set(available.map(a => normalizeProductBrand(a.name) || a.id));
       const customOnes = parsed
         .filter(p => p.id && p.id.startsWith('custom_'))
         .map(p => {
-          // If stored custom product is missing rich personas or coreSurfaces, auto-hydrate with deep intelligence
           if (!p.personas || p.personas.length === 0 || !p.whatIsTheProduct?.coreSurfaces) {
             const enriched = generateDeepTeardown(p.name, p.category);
             return {
@@ -33,9 +46,14 @@ export default function App() {
             };
           }
           return p;
+        })
+        .filter(c => {
+          const bKey = normalizeProductBrand(c.name) || c.id;
+          if (seenBrands.has(bKey) || available.some(a => a.id === c.id)) return false;
+          seenBrands.add(bKey);
+          return true;
         });
-      const customFiltered = customOnes.filter(c => !available.some(a => a.id === c.id));
-      return [...available, ...customFiltered];
+      return [...available, ...customOnes];
     } catch (e) {
       return available;
     }
