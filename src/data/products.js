@@ -23,6 +23,82 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 17 (2026-12-19): REVOLUT
+  // ========================================================
+  {
+    "id": "revolut",
+    "week": 4,
+    "day": 17,
+    "releaseDate": "2026-12-19",
+    "name": "Revolut",
+    "category": "Fintech & Consumer Super-App",
+    "badgeColor": "bg-indigo-100 text-indigo-800 border-indigo-300",
+    "iconColor": "text-indigo-600",
+    "tagline": "Building the borderless financial operating system by unbundling legacy retail banks and rebundling high-margin consumer, wealth, and lifestyle primitives into a high-frequency super-app.",
+    "heroMetric": "45M+ retail users across 38+ countries, generating $2.2B+ in annual revenue (2023) at ~70% gross margins with over £430M in pre-tax profit.",
+    "whatIsTheProduct": {
+      "summary": "Revolut is a global neobank and consumer financial super-app that converges everyday spending, multi-currency treasury, wealth management, and lifestyle perks into a single unified ledger. Built on proprietary multi-currency clearing infrastructure and regional banking licenses, it monetizes through interchange, FX spreads, and a tiered subscription ladder (Plus, Premium, Metal, Ultra).",
+      "coreSurfaces": [
+        {
+          "name": "Multi-Currency Accounts & Smart Cards",
+          "detail": "Real-time interbank FX across 30+ fiat currencies, dynamic CVV disposable virtual cards for fraud mitigation, and multi-rail cross-border P2P transfers via RevTag."
+        },
+        {
+          "name": "Tiered Subscription & Lifestyle Layer",
+          "detail": "Premium paid tiers ($3.99 to $55/month) unlocking travel insurance, global airport lounge access, eSIM data packages, and bundled third-party subscriptions like NordVPN and the Financial Times."
+        },
+        {
+          "name": "Wealth & Capital Markets",
+          "detail": "Commission-free fractional stock brokerage, direct crypto and precious metals trading, flexible high-yield cash funds, and automated round-up savings 'Vaults'."
+        },
+        {
+          "name": "Revolut Business & B2B Treasury",
+          "detail": "Counterpart commercial banking engine powering multi-currency corporate cards, merchant acquiring, automated expense management, and developer payroll APIs."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Europe & UK dominant (>75% transaction volume), with rapid expansion across APAC (Australia, Singapore, Japan), LatAm (Brazil, Mexico), and targeted US presence.",
+      "motivation": "Avoiding predatory bank FX margins, seeking real-time smartphone-native UX, and consolidating fragmented banking, trading, and budgeting applications.",
+      "ageDistribution": "Digital natives and mobile-first professionals aged 18-40, skewed heavily toward frequent travelers, expats, and tech-forward urbanites.",
+      "retentionBenchmark": "30-day cohort retention ~65%+, with paid-tier subscribers demonstrating >90% 12-month retention and a 4x higher LTV than free users."
+    },
+    "personas": [
+      {
+        "name": "Liam (29, London) - 'The Cross-Border Nomad'",
+        "archetype": "Remote Tech Worker & Frequent Traveler",
+        "goal": "Spend seamlessly abroad, get paid in foreign currencies without wire penalties, and eliminate hidden FX fees.",
+        "painPoint": "High-street retail banks charging 3-5% FX markups, non-transparent weekend spreads, and days of clearing delays on international wire transfers.",
+        "jtbd": "When I travel across Europe and get paid by international clients, I want instant interbank exchange rates and local IBANs so I can live friction-free without maintaining accounts in multiple jurisdictions.",
+        "behavior": "Conducts daily contactless card payments, executes weekly EUR/GBP conversions, and manages pooled holiday expenses with split-bill RevTags."
+      },
+      {
+        "name": "Elena (34, Madrid) - 'The Modern Wealth Consolidator'",
+        "archetype": "Affluent Retail Professional",
+        "goal": "Centralize daily spending, emergency liquid savings, and fractional wealth investments in a single high-design interface.",
+        "painPoint": "Context switching between legacy checking accounts, neo-brokerages, crypto exchanges, and fragmented loyalty programs with disconnected reporting.",
+        "jtbd": "When allocating my monthly disposable income, I want high-yield interest vaults, multi-asset trading, and premium lifestyle perks under one subscription so my personal balance sheet is completely automated.",
+        "behavior": "Direct-deposits salary monthly, auto-invests round-ups into index trackers, and utilizes Ultra concierge and lounge passes for monthly business flights."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "The Tiered Subscription Flywheel as Structural Margin Expansion",
+        "insight": "In Europe, where interchange fees are legally capped at 0.2% on debit and 0.3% on credit, standard neobank economics fail. Revolut solved this structural bottleneck by pioneering fintech consumer SaaS tiers (up to £540/year for Ultra), decoupling profitability from card swipe volume and creating upfront recurring working capital subsidized by low-cost third-party lifestyle software bundles."
+      },
+      {
+        "title": "Internalized Double-Entry Ledger as a Viral Distribution Moat",
+        "insight": "By settling peer-to-peer Revolut-to-Revolut payments off-rail on their proprietary internal ledger, Revolut eliminates card scheme and clearing network costs entirely. This zero-marginal-cost P2P mechanic operates as a viral social loop (bill splits, RevTags, group vaults) that simultaneously accelerates organic user acquisition and retains high-velocity capital within the Revolut ecosystem."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "Autonomous Personal Balance Sheet Optimization ('Auto-Treasury for Consumers'): Shift Revolut from a passive multi-asset wallet into an active, algorithmic treasury engine that autonomously sweeps idle capital across high-yield vaults, auto-hedges upcoming travel currency exposures based on calendar reservations, and rebalances spending wallets to minimize local taxes and payment friction in real-time.",
+      "tradeoffs": "Heightened scrutiny from financial conduct regulators regarding automated discretionary asset management and cross-border advisory classifications, alongside user distrust if algorithmic rebalancing triggers unexpected taxable events or locks transient liquidity during critical payment windows."
+    },
+    "interviewCheatSheet": "Revolut overcame the neobank low-interchange trap by scaling consumer subscriptions and executing a high-velocity product rebundling playbook spanning FX, wealth, and lifestyle. Its primary defensibility is an internal clearing ledger driving zero-cost viral P2P loops, paired with an aggressive cross-selling engine that dramatically lowers customer acquisition cost while capturing outsized multi-product customer lifetime value."
+  },
+
+  // ========================================================
   // DAY 16 (2026-12-13): RIPPLING
   // ========================================================
   {
