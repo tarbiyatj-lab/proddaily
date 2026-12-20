@@ -23,6 +23,82 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 18 (2026-12-20): MIRO
+  // ========================================================
+  {
+    "id": "miro",
+    "week": 4,
+    "day": 18,
+    "releaseDate": "2026-12-20",
+    "name": "Miro",
+    "category": "B2B PLG & Visual Collaboration",
+    "badgeColor": "bg-purple-100 text-purple-800 border-purple-300",
+    "iconColor": "text-purple-600",
+    "tagline": "The infinite digital canvas that unifies distributed product teams from divergent ideation to convergent enterprise execution.",
+    "heroMetric": "70M+ registered users across 250k+ organizations, including 99% of the Fortune 100, driven by an estimated $500M+ ARR and 120%+ Enterprise NRR.",
+    "whatIsTheProduct": {
+      "summary": "Miro is a collaborative whiteboard platform built on an infinite HTML5/WebGL canvas that aggregates distributed team workflows into spatial artifacts. It bridges synchronous workshop dynamics with asynchronous organizational documentation, serving as the connective tissue between planning, architecture, and sprint execution.",
+      "coreSurfaces": [
+        {
+          "name": "Infinite Canvas Engine",
+          "detail": "High-performance vector rendering engine supporting thousands of concurrent nodes, sticky notes, frames, and multiplayer cursor tracking with zero-latency state sync."
+        },
+        {
+          "name": "Facilitation & Workshop Suite",
+          "detail": "Built-in operational ceremonies toolkit featuring timers, private voting, cursor hiding, attention management ('Bring everyone to me'), and breakout frames."
+        },
+        {
+          "name": "Bi-Directional Ecosystem Hub",
+          "detail": "Live two-way synchronization with Jira, Azure DevOps, Figma, and Confluence, converting static whiteboard cards into actionable, real-time tracking entities."
+        },
+        {
+          "name": "Miro Assist & AI Canvas",
+          "detail": "Native spatial AI layer capable of clustering unstructured stickies by theme, summarizing complex board regions into PRDs, and auto-generating workflow architectures."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Global footprint led by North America (50%) and Europe (35%), with expanding enterprise deployments across tech hubs in APAC and LATAM.",
+      "motivation": "Eliminating cross-functional alignment drag in hybrid/remote work and translating unstructured discovery into structured delivery.",
+      "ageDistribution": "Primary users: 24-45 knowledge workers (Product Managers, Agile Coaches, UX Designers, Technical Architects, Strategy Consultants).",
+      "retentionBenchmark": "120-130% enterprise NRR; sustained stickiness anchored by internal domain-level K-factor viral loops (>0.4)."
+    },
+    "personas": [
+      {
+        "name": "Elena (34, San Francisco) - 'The Cross-Functional Product Lead'",
+        "archetype": "Enterprise Product Manager",
+        "goal": "Unify engineering, design, and business stakeholders around complex multi-quarter roadmaps without endless alignment meetings.",
+        "painPoint": "PRDs in Confluence get ignored and Figma mocks are too detailed for high-level technical scope debates.",
+        "jtbd": "'When I'm kicking off a multi-quarter product initiative, help me visualize the entire system end-to-end so everyone can debate, refine, and commit on one shared canvas.'",
+        "behavior": "Creates 2-3 project boards per sprint; facilitates backlog refinements; syncs canvas cards directly into Jira epics."
+      },
+      {
+        "name": "Marcus (41, London) - 'The Agile Transformation Coach'",
+        "archetype": "Head of Agile / Enterprise Transformation",
+        "goal": "Standardize quarterly PI (Program Increment) planning, retrospectives, and dependency mapping across 40 distributed squads.",
+        "painPoint": "Traditional remote meetings lack psychological safety and interactive engagement, leaving post-meeting action items unowned.",
+        "jtbd": "'When facilitating scaled agile ceremonies for 200 engineers, give me tight facilitation guardrails so we deliver an actionable dependency map on schedule.'",
+        "behavior": "Runs massive multi-stakeholder workshops quarterly; utilizes facilitation locks, private sticky notes, and aggregate dot-voting tools."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "The Board-Sharing Trojan Horse & Domain Capture",
+        "insight": "Miro turns external collaboration into its primary acquisition engine. A single creator invites 25 stakeholders to a review; participants interact for free, experience the zero-friction canvas, and export the pattern to their respective teams. Once a company's internal board density crosses critical mass, Miro triggers administrative security alerts (SSO/SCIM gating, domain capture), converting rogue credit-card spend into centralized, high-ACV enterprise licensing agreements (ELAs)."
+      },
+      {
+        "title": "The Ephemeral Scratchpad vs. System-of-Record Dilemma",
+        "insight": "Miro's strategic vulnerability is the 'graveyard canvas'—where high-energy brainstorming turns into abandoned visual detritus. To prevent churn to specialized tooling, Miro aggressively shifts down-funnel from transient whiteboarding to persistent systems-of-record via two-way sync with Jira, GitHub, and Salesforce, ensuring that visual canvas artifacts dictate operational reality rather than becoming stale diagrams."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "Autonomous Workflow Compiler: Transition Miro from a visual canvas into a deterministic execution engine. By using spatial layout parsing and multimodal LLMs, Miro can compile diagrammed user journeys, wireframes, and business logic into production-ready Jira backlogs, OpenAPI interface contracts, and automated Cypress integration tests with a single click, completely eliminating the manual PM translation tax.",
+      "tradeoffs": "Risks bloating the UI and intimidating non-technical business users (e.g., HR, Marketing); creating deterministic schemas out of intentionally ambiguous early-stage sketches could stifle creative, divergent exploration."
+    },
+    "interviewCheatSheet": "Miro won collaborative whiteboarding through world-class WebGL spatial performance and an aggressive PLG viral expansion loop that turns every workshop into an acquisition channel. Its long-term moat relies on transitioning from an ephemeral brainstorm scratchpad into an enterprise workflow engine via bi-directional integrations, defending its surface against FigJam's design-team grip and Microsoft's enterprise bundling."
+  },
+
+  // ========================================================
   // DAY 17 (2026-12-19): REVOLUT
   // ========================================================
   {
