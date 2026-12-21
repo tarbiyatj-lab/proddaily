@@ -23,6 +23,82 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 19 (2026-12-21): STRAVA
+  // ========================================================
+  {
+    "id": "strava",
+    "week": 4,
+    "day": 19,
+    "releaseDate": "2026-12-21",
+    "name": "Strava",
+    "category": "Consumer Social Fitness & Habit",
+    "badgeColor": "bg-blue-100 text-blue-800 border-blue-300",
+    "iconColor": "text-blue-600",
+    "tagline": "Strava transforms solitary athletic output into a high-engagement social network by weaponizing the quantified self against peer validation.",
+    "heroMetric": "120M+ registered athletes across 190+ countries, generating over 8 billion total activities with an estimated $275M+ ARR driven by a high-conversion subscription tier.",
+    "whatIsTheProduct": {
+      "summary": "Strava is the de facto social operating system for endurance athletes, bridging hardware data from GPS watches to a rich, community-driven activity feed. It combines deep telemetry analysis with social validation loops like Kudos, comments, and competitive segment leaderboards.",
+      "coreSurfaces": [
+        {
+          "name": "The Activity Feed",
+          "detail": "A chronological stream of peer workouts featuring maps, elevation profiles, photos, and performance metrics optimized for passive consumption and quick social interactions."
+        },
+        {
+          "name": "Segments & Leaderboards",
+          "detail": "Crowdsourced geographic tracks where users compete anonymously or directly against friends and pros for the coveted 'King/Queen of the Mountain' (KOM/QOM) titles."
+        },
+        {
+          "name": "Routes & Maps",
+          "detail": "Heatmaps and routing algorithms powered by community data that help users discover safe, highly-frequented running and cycling paths in unfamiliar areas."
+        },
+        {
+          "name": "Clubs & Challenges",
+          "detail": "Community retention engines that foster local run clubs, brand-sponsored campaigns, and monthly distance goals to drive consistent habit formation."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Global footprint with massive penetration in Western Europe (UK, France) and urban hubs across North America.",
+      "motivation": "Intrinsic drive for self-improvement coupled with extrinsic validation from peers, coaches, and the broader athletic community.",
+      "ageDistribution": "Millennials and Gen X (ages 25-54) with disposable income for premium cycling and running gear.",
+      "retentionBenchmark": "High organic word-of-mouth loop; once an athlete's local training group migrates to Strava, churn approaches zero due to social graph lock-in."
+    },
+    "personas": [
+      {
+        "name": "Marcus (34, Boulder) - 'The KOM Hunter'",
+        "archetype": "Competitive Amateur",
+        "goal": "Claim top spots on local cycling segments and peak for summer amateur races.",
+        "painPoint": "Fragmented training data and lack of recognition for hard solo efforts.",
+        "jtbd": "When I push my physical limits on a grueling climb, I want undeniable proof and public acknowledgment so that my suffering translates into social standing.",
+        "behavior": "Uploads 6 activities weekly, meticulously analyzes power meter data, and checks segment leaderboards daily."
+      },
+      {
+        "name": "Elena (29, London) - 'The Weekend Distance Builder'",
+        "archetype": "Social Habitualist",
+        "goal": "Maintain a consistent running routine and stay connected with scattered college friends.",
+        "painPoint": "Struggling with workout monotony and losing motivation during dark winter months.",
+        "jtbd": "When I finish a tough Sunday long run, I want to share my route and cheer on my friends so we hold each other accountable.",
+        "behavior": "Logs 3 runs a week, actively gives Kudos to peers, and participates in monthly distance challenges."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "The Hardware-Agnostic Social Graph Moat",
+        "insight": "By integrating seamlessly with Garmin, Wahoo, Apple, and Zwift, Strava avoided the hardware trap while capturing the definitive social graph of endurance sports, making it irreplaceable regardless of what watch a user wears."
+      },
+      {
+        "title": "Monetization Through Feature Paywalls",
+        "insight": "Strava successfully shifted advanced analytics (Beacon safety, relative effort, deep training logs) behind a paywall while keeping the core social network free, converting free utility users into paying subscribers without breaking network effects."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "Introduce an AI-powered 'Virtual Coach & Dynamic Training Group' that automatically matches users of similar paces in their local neighborhood to form private, goal-oriented squads with shared training plans.",
+      "tradeoffs": "Risk of alienating solo athletes who prefer solitude, increased moderation overhead for group safety, and potential friction if the AI training prescriptions clash with third-party coaching platforms like TrainingPeaks."
+    },
+    "interviewCheatSheet": "Strava has built an unassailable social graph for endurance athletes by remaining hardware-agnostic and weaponizing the quantified self. Its strategic edge lies in converting solitary sweat into high-retention social currency, creating a network effect where churn means social isolation."
+  },
+
+  // ========================================================
   // DAY 18 (2026-12-20): MIRO
   // ========================================================
   {
