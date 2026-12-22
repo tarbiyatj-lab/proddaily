@@ -23,6 +23,82 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 20 (2026-12-22): DOORDASH
+  // ========================================================
+  {
+    "id": "doordash",
+    "week": 4,
+    "day": 20,
+    "releaseDate": "2026-12-22",
+    "name": "DoorDash",
+    "category": "Three-Sided Logistics Marketplace",
+    "badgeColor": "bg-emerald-100 text-emerald-800 border-emerald-300",
+    "iconColor": "text-emerald-600",
+    "tagline": "Hyper-local logistics infrastructure connecting consumers, merchants, and independent dashers across food, grocery, and retail.",
+    "heroMetric": "$66B+ GOV run-rate, ~67% US food delivery market share, >18M DashPass subscribers.",
+    "whatIsTheProduct": {
+      "summary": "DoorDash is a three-sided on-demand logistics marketplace orchestrating real-time discovery and fulfillment across consumers, merchants, and independent couriers. By pairing algorithmic routing with predictive prep intelligence, it powers on-demand delivery for restaurants, convenience, and local retail at suburban and urban scale.",
+      "coreSurfaces": [
+        {
+          "name": "Consumer App & DashPass",
+          "detail": "Discovery feed, predictive search, group ordering, and a $9.99/mo subscription tier offering $0 delivery fees and reduced service fees to drive recurring frequency."
+        },
+        {
+          "name": "Dasher Mobile App",
+          "detail": "Dynamic batch-dispatch engine featuring real-time navigation, peak-pay heatmaps, automated pick-and-pack barcode scanning, and transparent earnings breakdowns."
+        },
+        {
+          "name": "Merchant Portal & DoorDash Drive",
+          "detail": "Kitchen order management tablet, menu optimization tools, working capital access, and a white-label fulfillment API powering delivery for merchants' direct channels."
+        },
+        {
+          "name": "Retail & CPG Ad Engine",
+          "detail": "First-party auction-based advertising system allowing local restaurants and global CPG brands to bid on high-intent search placements and carousel sponsorships."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Dominant across US suburban and tier-2/3 metro markets (~67% US market share); expanding internationally across Canada, Australia, and Europe via Wolt.",
+      "motivation": "Instant convenience and friction-free time reclamation for consumers; high-margin order velocity for merchants; flexible liquidity for dashers.",
+      "ageDistribution": "21-44 urban and suburban working professionals, dual-income households with kids, and college students.",
+      "retentionBenchmark": "DashPass cohorts retain at >55% after 12 months, ordering 2-3x more frequently with 30%+ higher lifetime value than non-subscribers."
+    },
+    "personas": [
+      {
+        "name": "Marcus (34, Austin) - 'Suburban Convenience Maximizer'",
+        "archetype": "Dual-Income Parent",
+        "goal": "Feed his family on busy weeknights without cooking, dishwashing, or enduring 90-minute wait times.",
+        "painPoint": "Dinner fatigue after work coupled with unpredictable delivery ETAs that disrupt bedtime schedules.",
+        "jtbd": "When my family's evening routine is overwhelmed, I want hot, reliable multi-course meals delivered within 35 minutes so our night stays on track.",
+        "behavior": "Orders 3-4x per week using DashPass; regularly bundles dinner with an emergency grocery item run."
+      },
+      {
+        "name": "Elena (28, Chicago) - 'Urban Gig-Economy Part-Timer'",
+        "archetype": "Flexible Dasher",
+        "goal": "Maximize hourly earnings during peak dinner rush windows (6 PM - 9 PM) to service personal debt.",
+        "painPoint": "Uncompensated kitchen wait times and deadhead miles on single-item, poorly batched drop-offs.",
+        "jtbd": "When I trade my evening downtime for gig work, I want dense, back-to-back delivery batches so my net hourly earnings stay above $25.",
+        "behavior": "Dashes 12-15 hours per week, selectively accepting high-density stacked routes in concentrated merchant clusters."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "Suburban Density as an Anti-UberEats Moat",
+        "insight": "While early rivals focused on dense urban centers utilizing bike couriers, DoorDash secured suburban car-based markets. Suburban orders feature 40-50% higher average order values due to family baskets, higher merchant retention due to lower foot traffic, and superior operational unit economics despite longer driving distances."
+      },
+      {
+        "title": "Drive & AdTech as Operating Margin Expansion",
+        "insight": "Restaurant logistics alone hit a structural margin ceiling due to driver supply costs and merchant take-rate caps. DoorDash unlocks operating leverage through DoorDash Drive (white-label B2B logistics for enterprise merchants like Walmart and Apple) and high-margin native ad auctions, converting variable fulfillment into high-margin platform software revenue."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "Intelligent Multi-Merchant Staging & Cross-Category Bundling: Transition from single-merchant checkout to automated multi-merchant grouping (e.g., entree from a restaurant, dessert from an ice-cream shop, and seltzer from a corner store) dispatched to a single dasher with synchronized prep triggers and zero added consumer delivery fees.",
+      "tradeoffs": "Vastly increases kitchen dispatch orchestration complexity; any single merchant prep delay cascades into cold food and delivery SLA misses, risking customer trust across multiple merchants simultaneously."
+    },
+    "interviewCheatSheet": "DoorDash won logistics not by optimizing food delivery in Manhattan, but by dominating high-AOV, car-friendly suburban family corridors to establish local fulfillment density. DashPass drives high-frequency consumer lock-in, while DoorDash Drive and high-margin AdTech subsidize operational overhead and Dasher payouts. In an interview, position DoorDash not as an aggregator, but as the foundational operating system and logistics utility for local physical commerce."
+  },
+
+  // ========================================================
   // DAY 19 (2026-12-21): STRAVA
   // ========================================================
   {
