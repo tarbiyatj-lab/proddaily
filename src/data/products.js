@@ -23,6 +23,82 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 21 (2026-12-23): PERPLEXITY
+  // ========================================================
+  {
+    "id": "perplexity",
+    "week": 5,
+    "day": 21,
+    "releaseDate": "2026-12-23",
+    "name": "Perplexity",
+    "category": "AI Answer & Search Engine",
+    "badgeColor": "bg-amber-50 text-amber-800 border-amber-200",
+    "iconColor": "text-amber-600",
+    "tagline": "Perplexity transforms the fragmented search experience into a unified, citation-backed knowledge synthesis engine.",
+    "heroMetric": "Surpassed 500 million monthly queries in 2024 with a reported $50M+ ARR trajectory.",
+    "whatIsTheProduct": {
+      "summary": "Perplexity is an AI-native answer engine that replaces the traditional 'blue link' search paradigm with real-time, cited, and conversational responses. It utilizes a multi-model routing architecture to balance speed and reasoning depth for complex information retrieval.",
+      "coreSurfaces": [
+        {
+          "name": "The Answer Engine",
+          "detail": "A real-time search interface that synthesizes LLM outputs with live web indexing to provide direct answers."
+        },
+        {
+          "name": "Pro Search",
+          "detail": "A multi-step reasoning agent that breaks complex queries into sub-tasks to perform iterative web searches."
+        },
+        {
+          "name": "Collections",
+          "detail": "Persistent, shareable knowledge bases that organize research threads into collaborative, structured documents."
+        },
+        {
+          "name": "Pages",
+          "detail": "A generative publishing tool that converts search threads into formatted, visual articles for easy dissemination."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Global, with high concentration in North America and tech-forward urban hubs.",
+      "motivation": "Cognitive offloading and time-to-insight reduction in complex information discovery.",
+      "ageDistribution": "25-45, primarily knowledge workers, researchers, and early-adopter professionals.",
+      "retentionBenchmark": "High habitual usage among Pro subscribers who integrate it into daily professional workflows (e.g., coding, market research)."
+    },
+    "personas": [
+      {
+        "name": "Alex (32, San Francisco) - 'The Power Researcher'",
+        "archetype": "Information Worker",
+        "goal": "Synthesize market trends without reading ten separate articles.",
+        "painPoint": "Ad-clutter and SEO-spam in traditional search engines.",
+        "jtbd": "When I am researching a new industry, I want to get a summarized, cited overview so I can reach a conclusion in minutes.",
+        "behavior": "Uses Pro Search 5-10 times daily for technical and strategic validation."
+      },
+      {
+        "name": "Sarah (28, London) - 'The Content Strategist'",
+        "archetype": "Creative Professional",
+        "goal": "Draft factual, well-sourced summaries for client reports.",
+        "painPoint": "Manual fact-checking and formatting data from disparate sources.",
+        "jtbd": "When I need to build a deck, I want to pull verified information and citations instantly so I can focus on storytelling.",
+        "behavior": "Uses Pages and Collections to curate and export research weekly."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "The Citation Moat",
+        "insight": "By making citations the primary UI element, Perplexity builds trust and mitigates hallucination fears, creating a defensive moat against generic LLM chatbots."
+      },
+      {
+        "title": "The Feedback Loop",
+        "insight": "The 'Related Questions' and 'Pro Search' refinement loops create a high-quality data flywheel that improves model performance specifically for information retrieval tasks."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "Introduce 'Active Synthesis' where Perplexity acts as a persistent research agent that proactively notifies users of updates to their saved Collections based on new web events.",
+      "tradeoffs": "Increased compute costs and potential privacy concerns regarding proactive monitoring of user interests."
+    },
+    "interviewCheatSheet": "Perplexity wins by shifting the paradigm from 'search' to 'answer,' leveraging a B2C subscription model that prioritizes utility over ad-driven engagement. Its strategic edge lies in its citation-first architecture, which creates a high-trust loop that is difficult for pure LLM providers to replicate without significant infrastructure investment."
+  },
+
+  // ========================================================
   // DAY 20 (2026-12-22): DOORDASH
   // ========================================================
   {
