@@ -23,6 +23,82 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 22 (2026-12-24): CLOUDFLARE
+  // ========================================================
+  {
+    "id": "cloudflare",
+    "week": 5,
+    "day": 22,
+    "releaseDate": "2026-12-24",
+    "name": "Cloudflare",
+    "category": "Edge Cloud & Security Infra",
+    "badgeColor": "bg-rose-100 text-rose-800 border-rose-300",
+    "iconColor": "text-rose-600",
+    "tagline": "Building a faster, safer, and programmable internet by running developer logic and security rules directly on a global edge network milliseconds from end users.",
+    "heroMetric": "~20% of the web powered, $1.3B+ ARR, 115%+ Net Retention Rate, operating in 330+ cities across 120+ countries.",
+    "whatIsTheProduct": {
+      "summary": "Cloudflare is a global edge cloud network that provides DNS, CDN, Zero Trust security, DDoS mitigation, and serverless compute (Workers). It acts as a unified software-defined layer sitting between end-users and origin servers, insulating enterprise infrastructure from cyber threats while running ultra-low-latency code globally.",
+      "coreSurfaces": [
+        {
+          "name": "Cloudflare Workers & V8 Engine",
+          "detail": "Serverless compute platform running JavaScript/Wasm on V8 isolates rather than heavy container instances, enabling zero cold starts and sub-millisecond startup times."
+        },
+        {
+          "name": "Application Security & WAF Suite",
+          "detail": "Automated DDoS mitigation, WAF rules engine, bot management, and rate limiting running natively on every edge node in a single pass."
+        },
+        {
+          "name": "Cloudflare Zero Trust (Access & Gateway)",
+          "detail": "Corporate network access control replacing legacy VPNs with identity-aware, posture-checked perimeter protection for distributed workforces."
+        },
+        {
+          "name": "Cloudflare Control Plane & API Infrastructure",
+          "detail": "Unified dashboard and declarative Terraform APIs for configuring DNS records, page rules, cache policies, and edge worker deployments."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Global footprint with 330+ edge data centers delivering low-latency traffic in over 120 countries.",
+      "motivation": "Consolidate point-solution vendor sprawl (CDN, WAF, VPN, DNS) into a single high-performance edge platform with low developer friction and predictable billing.",
+      "ageDistribution": "Enterprise IT/SecOps Leaders (35-55) & Full-Stack/DevOps Engineers (22-45).",
+      "retentionBenchmark": "Enterprise Dollar-Based Net Retention Rate (DBNRR) consistently >115%; extremely sticky due to DNS and deep application coupling."
+    },
+    "personas": [
+      {
+        "name": "Alex (34, San Francisco) - 'The DevSecOps Lead'",
+        "archetype": "Enterprise DevOps Engineer",
+        "goal": "Maintain 99.999% site availability while locking down perimeter security without degrading latency.",
+        "painPoint": "Fragmented vendor stack (Akamai CDN + AWS WAF + Palo Alto VPN) leading to high latency and complex firewall rules.",
+        "jtbd": "When traffic spikes or automated attacks hit, I want automatic edge filtering so our core origin servers never crash.",
+        "behavior": "Audits traffic analytics daily, deploys Terraform updates weekly, adjusts WAF rules during traffic anomalies."
+      },
+      {
+        "name": "Elena (29, Berlin) - 'The Modern Full-Stack Developer'",
+        "archetype": "Serverless Developer",
+        "goal": "Build ultra-fast global SaaS features without managing AWS multi-region infrastructure or suffering cold-start delays.",
+        "painPoint": "AWS Lambda cold starts, complex IAM roles, and exorbitant cloud egress fees killing app performance and margin.",
+        "jtbd": "When I push code, I want it executed within 10ms of every global user without thinking about region provisioning.",
+        "behavior": "Deploys Cloudflare Workers via Wrangler CLI multiple times daily, monitors KV and Vectorize usage weekly."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "V8 Isolates vs. Docker Containers (Structural Cost Advantage)",
+        "insight": "Cloudflare Workers use V8 isolates rather than Docker containers or Virtual Machines, running thousands of tenant scripts in a single OS process. This cuts memory overhead by 10x, eliminates cold-starts entirely, and allows Cloudflare to offer a disruptive freemium PLG tier that anchors developer mindshare before upselling enterprise contracts."
+      },
+      {
+        "title": "Single-Pass Anycast Software Architecture",
+        "insight": "Unlike legacy CDNs that route traffic through specialized hardware appliances sequentially, Cloudflare inspects, decrypts, and executes logic in a single software pass on every server across its Anycast network. This architecture allows them to deploy new security capabilities globally without hardware retrofits, driving marginal delivery costs down near zero."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "Autonomous Edge Mesh for Generative AI Agents: A zero-config AI execution layer that dynamically shards, caches, and runs LLM inference models at edge POPs based on real-time compute pricing and user proximity, pairing local Vectorize RAG lookups directly with Workers.",
+      "tradeoffs": "High capital expenditure required for global GPU edge deployment; potential margin compression if compute-intensive AI workloads aren't priced accurately; added operational complexity in debugging stateful edge-AI synchronization."
+    },
+    "interviewCheatSheet": "Cloudflare monetizes via a classic developer-led PLG land-and-expand motion, scaling free DNS/Worker users into multi-million dollar enterprise Zero Trust contracts. Its core competitive moat is its single-pass software architecture deployed across an Anycast network, delivering structural cost and latency advantages over AWS and Akamai. For PMs, Cloudflare represents the ideal case study in turning network infrastructure into a programmable developer platform."
+  },
+
+  // ========================================================
   // DAY 21 (2026-12-23): PERPLEXITY
   // ========================================================
   {
