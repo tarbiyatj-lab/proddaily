@@ -23,6 +23,82 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 23 (2026-12-25): GITHUB ACTIONS
+  // ========================================================
+  {
+    "id": "github_actions",
+    "week": 5,
+    "day": 23,
+    "releaseDate": "2026-12-25",
+    "name": "GitHub Actions",
+    "category": "Developer CI/CD Platform",
+    "badgeColor": "bg-indigo-100 text-indigo-800 border-indigo-300",
+    "iconColor": "text-indigo-600",
+    "tagline": "Turning source code commits directly into automated workflows, seamlessly bridging code hosting with cloud infrastructure deployment.",
+    "heroMetric": "Used by 100M+ developers across 400M+ repositories, running tens of millions of CI/CD jobs daily.",
+    "whatIsTheProduct": {
+      "summary": "GitHub Actions is an integrated continuous integration and continuous delivery (CI/CD) platform built directly into GitHub. It allows developers to automate everything from simple testing scripts to complex multi-cloud deployment pipelines triggered by any Git event.",
+      "coreSurfaces": [
+        {
+          "name": "Workflow YAML Editor",
+          "detail": "Declarative configuration interface defining jobs, steps, environment variables, and trigger events."
+        },
+        {
+          "name": "GitHub Actions Marketplace",
+          "detail": "Ecosystem of community and vendor-maintained modular actions that eliminate boilerplate setup."
+        },
+        {
+          "name": "Hosted Runners Infrastructure",
+          "detail": "Managed virtual machine fleets across Linux, Windows, and macOS that execute code safely in isolated sandboxes."
+        },
+        {
+          "name": "Security & Secret Management",
+          "detail": "Encrypted environment variables and OIDC integration for passwordless cloud deployments to AWS, Azure, and GCP."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Global developer hubs concentrated in North America, Western Europe, and APAC.",
+      "motivation": "Eliminating manual release toil and securing the software supply chain without context-switching out of GitHub.",
+      "ageDistribution": "Professional software engineers and DevOps practitioners aged 22-55.",
+      "retentionBenchmark": "Extremely high lock-in; once a repository's entire release pipeline is tied to Actions, migration cost approaches infinity."
+    },
+    "personas": [
+      {
+        "name": "Marcus (31, Seattle) - 'The Reliability Engineer'",
+        "archetype": "Platform Engineer",
+        "goal": "Standardize secure, repeatable deployment pipelines across 200 microservices.",
+        "painPoint": "Maintaining brittle internal Jenkins servers and managing SSH keys.",
+        "jtbd": "When shipping code to production, I want automated safety gates so that I can deploy multiple times a day without breaking user experiences.",
+        "behavior": "Spends time writing custom composite actions and reviewing enterprise runners."
+      },
+      {
+        "name": "Elena (26, Berlin) - 'The Full-Stack Builder'",
+        "archetype": "Software Developer",
+        "goal": "Run automated unit tests instantly on every pull request.",
+        "painPoint": "Discovering merge conflicts and broken builds only after merging into main.",
+        "jtbd": "When opening a pull request, I want immediate feedback on my code quality so that I can fix bugs before human code review begins.",
+        "behavior": "Checks CI status badges constantly and restarts failed jobs."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "Ecosystem-Driven Distribution Moat",
+        "insight": "By enabling third-party developers to publish actions to a central marketplace, GitHub turned its user base into an extension ecosystem, replicating the flywheel of mobile app stores."
+      },
+      {
+        "title": "Usage-Based Monetization Leverage",
+        "insight": "GitHub bundles generous free minutes with Team and Enterprise tiers, then monetizes heavy build usage and larger runner sizes, capturing high-margin revenue directly as organizations scale."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "Introduce an AI-native debugging copilot that automatically diagnoses failing YAML configurations, rewrites broken test scripts, and patches vulnerable container dependencies directly inline.",
+      "tradeoffs": "High compute costs for running LLM agents on raw build logs, plus potential security risks if AI auto-fixes introduce regressions or leak repository secrets."
+    },
+    "interviewCheatSheet": "GitHub Actions weaponizes developer proximity by embedding CI/CD natively into the source control monopoly, creating a massive usage-based revenue stream with an unassailable switching cost moat."
+  },
+
+  // ========================================================
   // DAY 22 (2026-12-24): CLOUDFLARE
   // ========================================================
   {
