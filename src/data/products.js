@@ -23,6 +23,82 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 24 (2026-12-26): WISE
+  // ========================================================
+  {
+    "id": "wise",
+    "week": 5,
+    "day": 24,
+    "releaseDate": "2026-12-26",
+    "name": "Wise",
+    "category": "Cross-Border Payments & FX Rails",
+    "badgeColor": "bg-purple-100 text-purple-800 border-purple-300",
+    "iconColor": "text-purple-600",
+    "tagline": "Replacing correspondent banking with a proprietary peer-cleared, local-in local-out cross-border settlement ledger at true mid-market exchange rates.",
+    "heroMetric": "£118B+ annual cross-border volume, ~63% instant transfers (<20s), and an average take-rate compressed to 0.67% driving £1.1B+ in annual revenue.",
+    "whatIsTheProduct": {
+      "summary": "Wise is a global money movement network that bypasses SWIFT by connecting directly to domestic payment rails across 50+ countries. Instead of physically wiring money across borders, Wise matches offsetting local currency flows in real time or rebalances liquidity pools via automated treasury management. Users and enterprises access multi-currency accounts, instant remittances, debit cards, and white-label core FX rails through a single unified architecture.",
+      "coreSurfaces": [
+        {
+          "name": "Send Money (Core Remittance Engine)",
+          "detail": "Guaranteed FX rate quote engine with 24-48 hour lock-in, dynamic route-cost attribution, and deterministic time-to-destination tracking."
+        },
+        {
+          "name": "Wise Account & Multi-Currency Treasury",
+          "detail": "Virtual local account details (IBAN, Sort Code, Routing Number) across 9+ currencies allowing users to hold, convert, and spend 40+ currencies via linked Visa/Mastercard."
+        },
+        {
+          "name": "Wise Business & Batch Payouts",
+          "detail": "Multi-signatory approval workflows, automated multi-currency payroll batch processing, and direct accounting integrations with Xero and QuickBooks."
+        },
+        {
+          "name": "Wise Platform (B2B2C Embedded Rails)",
+          "detail": "Enterprise infrastructure API enabling neo-banks and incumbents (e.g., Monzo, Shinhan Bank, Interactive Brokers) to route cross-border wires directly over Wise's clearing network."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Global footprint anchored in UK, EEA, North America, Australia, and rapidly expanding Southeast Asia corridors.",
+      "motivation": "Eliminating predatory bank FX markups, ending opaque intermediary wire fees, and achieving deterministic real-time settlement.",
+      "ageDistribution": "24–45 digital natives, expats, freelance remote workers, and cross-border SMB finance teams.",
+      "retentionBenchmark": "65%+ 12-month cohort retention with net volume expansion driven by SMB multi-currency working capital stickiness."
+    },
+    "personas": [
+      {
+        "name": "Mateo (31, Lisbon) - 'The Cross-Border Contractor'",
+        "archetype": "Remote Tech Worker / Expat",
+        "goal": "Receive USD from a US employer and spend EUR locally without losing 3-5% to traditional wire conversions.",
+        "painPoint": "Traditional retail banks charged $35 incoming wire fees, undisclosed 3% FX spreads, and took 4 days to clear funds.",
+        "jtbd": "When I invoice my US client, I want local ACH routing details so I can receive funds instantly and convert to EUR at mid-market rates whenever liquidity is needed.",
+        "behavior": "Receives USD monthly via ACH, auto-converts 70% to EUR, and spends daily via the Wise debit card across Europe."
+      },
+      {
+        "name": "Elena (38, London) - 'The Global SMB Operator'",
+        "archetype": "Bootstrapped E-Commerce Founder",
+        "goal": "Pay manufacturing suppliers in China (CNY) and marketing agencies in the US (USD) while collecting sales proceeds in EUR and GBP.",
+        "painPoint": "Maintaining foreign currency accounts with Tier-1 banks required steep minimum balances, manual wire forms, and unpredictable intermediary deductions.",
+        "jtbd": "When paying international vendors, I want transparent, flat fee structures and bulk CSV payouts so my operations run without FX leakage or vendor delivery delays.",
+        "behavior": "Runs bi-weekly payroll and supplier disbursements across 15 vendors, maintaining floating balances in GBP, EUR, and USD."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "Local-to-Local Clearing as an Insurmountable Liquidity Moat",
+        "insight": "Wise is not a wrapper on SWIFT; it is a federation of domestic direct memberships (e.g., Faster Payments in the UK, FedNow/ACH in the US, SEPA in Europe). Wise eliminates the classic correspondent banking chain. This creates a supply-side economies of scale flywheel: higher volume lowers unit clearing costs, which Wise passes back as lower customer fees ('Mission Zero'), creating a structural price moat traditional banks cannot match without cannibalizing non-interest FX income."
+      },
+      {
+        "title": "Embedded Infrastructure (Wise Platform) as an Asymmetric CAC Defense",
+        "insight": "By turning competitors like Monzo, N26, and traditional regional banks into B2B distribution partners via Wise Platform, Wise effectively monetizes payments it cannot capture organically. This structurally lowers blended CAC, aggregates wholesale liquidity to optimize proprietary treasury rebalancing, and establishes Wise as the default utility layer for global consumer banking."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "Autonomous AI-Driven Working Capital & FX Hedging Engine for SMBs",
+      "tradeoffs": "Transitioning from transactional FX into automated treasury management and mini-hedging requires Wise to take on credit risk, counterparty exposure, and strict cross-jurisdictional derivatives regulatory compliance, potentially disrupting its capital-light operating model."
+    },
+    "interviewCheatSheet": "Wise dismantled correspondent banking by building a ledger of localized clearing endpoints connected to an internal netting engine. Its core strategic moat is scale-driven cost leadership: driving FX fees toward zero makes customer acquisition virtually free through word-of-mouth while building insurmountable wholesale liquidity. Long-term defensibility relies on embedding Wise Platform directly into bank cores, transforming potential competitors into downstream distribution channels."
+  },
+
+  // ========================================================
   // DAY 23 (2026-12-25): GITHUB ACTIONS
   // ========================================================
   {
