@@ -23,6 +23,82 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 25 (2026-12-27): DATADOG
+  // ========================================================
+  {
+    "id": "datadog",
+    "week": 5,
+    "day": 25,
+    "releaseDate": "2026-12-27",
+    "name": "Datadog",
+    "category": "Cloud Observability & Security",
+    "badgeColor": "bg-blue-100 text-blue-800 border-blue-300",
+    "iconColor": "text-blue-600",
+    "tagline": "Unifying metrics, traces, and logs under a single agent to convert high-cardinality telemetry into engineering velocity.",
+    "heroMetric": "$2.68B ARR (2024), 115%+ NRR, 83% of ARR from customers using 2+ modules, ~98% gross retention.",
+    "whatIsTheProduct": {
+      "summary": "Datadog is an enterprise SaaS observability and cloud security platform that ingests, correlates, and visualizes real-time metrics, traces, and logs across complex distributed environments. Its unified lightweight agent abstracts heterogeneous infrastructure into an integrated control plane, collapsing incident detection and resolution times for platform and DevOps teams.",
+      "coreSurfaces": [
+        {
+          "name": "Unified Host & DaemonSet Agent",
+          "detail": "Single footprint binary deployed per host or container pod that auto-discovers services, scrapes runtime telemetry, injects tracing headers, and compresses data upstream."
+        },
+        {
+          "name": "APM & Distributed Trace Explorer",
+          "detail": "End-to-end request visualization combining flame graphs with synchronous database queries, correlated error logs, and infrastructure health metrics without context-switching."
+        },
+        {
+          "name": "Logs Without Limits Ingestion Engine",
+          "detail": "Decoupled ingestion and indexing pipeline allowing enterprises to parse 100% of raw operational logs cheaply while dynamically indexing and archiving specific debugging streams."
+        },
+        {
+          "name": "Watchdog Causal AI Engine",
+          "detail": "Algorithmic anomaly detection and topology-aware root cause analysis that continuously baselines application behavior to proactively alert on latent regressions."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Global footprint with 70%+ revenue from North America, alongside accelerating adoption across EMEA and APAC cloud-native enterprises.",
+      "motivation": "Eliminating catastrophic outage downtime, consolidating fragmented open-source observability silos, and reducing engineer on-call toil.",
+      "ageDistribution": "Mid-to-senior DevOps/SRE engineers, Platform Architects, and VP/Director-level engineering buyers across mid-market and Global 2000 enterprises.",
+      "retentionBenchmark": "Industry-leading net revenue retention of 115-130% and gross revenue retention of ~98%, anchored by organic cloud workload expansion."
+    },
+    "personas": [
+      {
+        "name": "Elena (37, Seattle) - 'The Production Guardian'",
+        "archetype": "VP of Infrastructure / SRE",
+        "goal": "Enforce strict 99.99% service availability across 600 microservices while governing cloud observability spend.",
+        "painPoint": "Engineers wasting hours triaging SEV-1 incidents across disconnected tools like Grafana, Splunk, and CloudWatch.",
+        "jtbd": "'When our primary checkout pipeline degrades, I need immediate automated correlation between code commits, database contention, and pod health so we remediate before SLOs breach.'",
+        "behavior": "Monitors executive SLO health dashboards daily, reviews cloud capacity forecasting weekly, and conducts quarterly spend-vs-ingestion re-allocations."
+      },
+      {
+        "name": "Marcus (29, Austin) - 'The Canary Shipper'",
+        "archetype": "Senior Backend Product Engineer",
+        "goal": "Ship high-throughput service features rapidly without silently degrading downstream API latency.",
+        "painPoint": "Flaky p99 latency spikes that can only be diagnosed by writing custom queries across distributed, unindexed log clusters.",
+        "jtbd": "'When I roll out a canary release, I need real-time trace telemetry and automated error profiling to verify zero customer impact before full rollout.'",
+        "behavior": "Traces daily CI/CD canary deployments, checks APM flame graphs post-release, and maintains service-level monitor alerts tied directly to PagerDuty."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "The Single-Agent Zero-Friction Land-and-Expand Moat",
+        "insight": "Datadog's architectural moat is the host-level agent footprint. Once enterprise infosec and platform teams deploy the daemon to their fleet for basic infrastructure monitoring, cross-selling additional products (APM, Log Management, Cloud SIEM) requires zero procurement deployment friction—often only a single YAML flag change or UI toggle, driving exceptional NRR."
+      },
+      {
+        "title": "Multi-Dimensional Consumption Billing as an Optimization Vector",
+        "insight": "By pricing across distinct volume metrics (hosts, ingested spans, retained log gigabytes, synthetic runs), Datadog maximizes economic capture from cloud growth. However, this creates an inherent PM tension: customers actively engineer downsampling scripts to prevent bill shock, forcing Datadog to continuously launch pricing-retention features (e.g., Flex Logs) to preempt open-source displacement."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "Autonomous Closed-Loop Remediation Engine: Evolve Datadog from passive diagnostics to active self-healing by integrating deterministic runtime sandboxes that auto-generate, safety-test, and execute infrastructure mutations (e.g., dynamic circuit breaking, targeted pod scaling, automated rollback PRs) based on correlated causal analysis.",
+      "tradeoffs": "Massive enterprise blast-radius risk if false-positive anomalies trigger unintended production mutations; significant infosec pushback against granting read-write control plane access to an external SaaS vendor; potential structural headwind to compute-based telemetry ingestion billing if failures are resolved instantaneously."
+    },
+    "interviewCheatSheet": "Datadog wins by converting operational telemetry into an unified enterprise platform, leveraging a ubiquitous single-agent architecture that turns initial infrastructure lands into massive multi-product cross-sells (>80% using 2+ modules). Its enterprise moat is rooted in deep platform integration, high switching costs, and unified cross-telemetry context, delivering ~98% gross retention. In a senior PM interview, analyze Datadog through the lens of usage-based monetization trade-offs and the strategic imperative to shift from diagnostic observability to proactive, AI-driven remediation before OpenTelemetry commoditizes the data tier."
+  },
+
+  // ========================================================
   // DAY 24 (2026-12-26): WISE
   // ========================================================
   {
