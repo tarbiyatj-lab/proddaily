@@ -23,6 +23,82 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 26 (2026-12-28): PLAID
+  // ========================================================
+  {
+    "id": "plaid",
+    "week": 6,
+    "day": 26,
+    "releaseDate": "2026-12-28",
+    "name": "Plaid",
+    "category": "Fintech Infrastructure & APIs",
+    "badgeColor": "bg-emerald-100 text-emerald-800 border-emerald-300",
+    "iconColor": "text-emerald-600",
+    "tagline": "The developer-first infrastructure layer that turns fragmented, legacy financial rails into a modern, programmable data network.",
+    "heroMetric": "12,000+ connected financial institutions, 8,000+ apps powered, and over 1 in 3 US adults with bank accounts linked.",
+    "whatIsTheProduct": {
+      "summary": "Plaid is a financial data aggregation and open-banking platform that connects consumer bank accounts to fintech applications through standardized APIs. It abstracts thousands of legacy banking protocols, multi-factor authentication flows, and core banking systems into drop-in client SDKs and clean REST endpoints for identity, balance, and transaction data.",
+      "coreSurfaces": [
+        {
+          "name": "Plaid Link",
+          "detail": "A drop-in client-side web and mobile SDK that handles credential authentication, OAuth redirects, and institution error-recovery without exposing raw credentials to the host application."
+        },
+        {
+          "name": "Core Data APIs (Auth, Balance, Transactions)",
+          "detail": "Standardized RESTful endpoints delivering enriched, deduplicated JSON payloads that normalize disparate banking schemas into clean transaction categories and verified balances."
+        },
+        {
+          "name": "Developer Dashboard & Sandbox",
+          "detail": "A mission-control console providing synthetic bank test environments, mock MFA challenges, API key lifecycle management, and real-time webhook telemetry."
+        },
+        {
+          "name": "Plaid Portal & Permission Management",
+          "detail": "A consumer-facing privacy control surface enabling end users to audit connected applications, review shared data scopes, and asynchronously revoke account access."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Dominant market presence in the United States and Canada, with strategic open-banking footprints across the UK and European Union.",
+      "motivation": "Engineering teams seeking to eliminate months of custom bank integration and scraper maintenance to achieve instant bank account onboarding.",
+      "ageDistribution": "B2B Buyers: 26–45 year-old software engineers, fintech PMs, and risk leaders; End Users: 18–45 digitally active banking consumers.",
+      "retentionBenchmark": "Estimated 120%+ Net Revenue Retention (NRR), powered by customer transaction volume growth and cross-sell into Signal, Identity, and Transfer APIs."
+    },
+    "personas": [
+      {
+        "name": "Marcus (32, San Francisco) - 'The Pragmatic Fintech Architect'",
+        "archetype": "Staff Engineer at a Series A Neobank",
+        "goal": "Ship an instant bank account linking and funding flow within a two-week sprint with zero compliance liability.",
+        "painPoint": "Integrating with fragmented, brittle bank APIs or writing bespoke screen scrapers that break whenever a bank updates its login UI.",
+        "jtbd": "When building our account funding flow, I want to embed a single SDK and receive a tokenized account ID, so our users can transfer money immediately without our backend touching raw banking credentials.",
+        "behavior": "Daily webhook monitoring during product launches; weekly inspection of endpoint response times and Sandbox edge cases."
+      },
+      {
+        "name": "Elena (39, New York) - 'The Credit Risk VP'",
+        "archetype": "Head of Risk & Underwriting at a Digital Lending Platform",
+        "goal": "Verify real-time borrower cash flow and payroll deposits without relying on easily manipulated PDF bank statements.",
+        "painPoint": "High fraud rates and 48-hour loan approval delays caused by manual document reviews and stale credit bureau scores.",
+        "jtbd": "When evaluating a loan applicant's creditworthiness, I want verified, real-time transaction history and balance data, so that I can automate instant underwriting decisions while minimizing default rates.",
+        "behavior": "Configures automated risk rules, monitors Plaid Signal return-risk scores, and reviews conversion drop-offs across user risk tiers."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "The Stored Credential Flywheel",
+        "insight": "Plaid's moat is not just developer ergonomics; it is an emerging consumer data network. As millions of users authenticate through Plaid Link across multiple apps, Plaid recognizes returning devices and pre-populates bank connections, converting a standard B2B developer tool into a high-conversion consumer habit that makes it unviable for fintechs to switch to competing aggregators."
+      },
+      {
+        "title": "Weaponizing Developer Demand Against Incumbent Banks",
+        "insight": "Plaid strategically turned an operational weakness—banks actively blocking screen-scraping—into a structural advantage. By amassing millions of consumer connection attempts via top apps, Plaid created consumer outcry whenever banks severed access, forcing recalcitrant tier-1 institutions to sign direct bilateral OAuth agreements that institutionalized Plaid's market position."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "Autonomous Multi-Rail Money Movement & Real-Time Clearing: Expand beyond data aggregation and basic ACH by dynamically routing payments across FedNow, RTP, and ACH based on real-time fraud risk (Plaid Signal), ledger balance, and fee constraints, effectively transforming Plaid into an intelligent clearinghouse.",
+      "tradeoffs": "Assuming direct settlement and credit default risk introduces substantial regulatory and balance sheet liabilities, while directly competing with partner payment processors and sponsor banks risks channel conflict."
+    },
+    "interviewCheatSheet": "Plaid dominates financial infrastructure through a developer-first abstraction layer that solved the catastrophic fragmentation of 12,000+ legacy banking systems. Its defensibility lies in its dual-sided network: high-converting consumer Link ubiquity paired with bilateral bank OAuth contracts. Its monetization model scales automatically with the transaction and user expansion of the broader fintech ecosystem."
+  },
+
+  // ========================================================
   // DAY 25 (2026-12-27): DATADOG
   // ========================================================
   {
