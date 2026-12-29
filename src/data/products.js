@@ -23,6 +23,82 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 27 (2026-12-29): SLACK
+  // ========================================================
+  {
+    "id": "slack",
+    "week": 6,
+    "day": 27,
+    "releaseDate": "2026-12-29",
+    "name": "Slack",
+    "category": "Enterprise Messaging & Workflow",
+    "badgeColor": "bg-amber-50 text-amber-800 border-amber-200",
+    "iconColor": "text-amber-600",
+    "tagline": "Transforming enterprise communication from fragmented email silos into an extensible, real-time productivity operating system.",
+    "heroMetric": "38M+ DAU, 79% Fortune 100 penetration, and historically 125%+ enterprise Net Retention Rate (NRR) driven by organic bottom-up expansion.",
+    "whatIsTheProduct": {
+      "summary": "Slack is a channel-based enterprise collaboration platform and integration orchestration layer that unifies people, contextual data, and software systems. Built on a persistent, indexed state machine of conversations, files, and webhooks, it acts as a digital headquarters for distributed and hybrid knowledge workers.",
+      "coreSurfaces": [
+        {
+          "name": "Channels & Threads",
+          "detail": "Topic-partitioned public/private spaces with nested asynchronous discussion threads that isolate noise and preserve centralized organizational memory."
+        },
+        {
+          "name": "Slack Connect",
+          "detail": "Secure cross-organizational federation enabling external vendors, partners, and clients to collaborate across separate enterprise tenants without switching accounts."
+        },
+        {
+          "name": "Workflow Builder & Canvas",
+          "detail": "A visual, no-code logic engine paired with in-channel persistent rich documents for automating approvals, incident intake, and lightweight runbooks."
+        },
+        {
+          "name": "Huddles & Clips",
+          "detail": "Lightweight, audio-first virtual coworking rooms with multi-cursor screen sharing and asynchronous video/audio snippets to substitute for spontaneous watercooler syncs."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Global footprint led by North America (~55% ARR), followed by EMEA (25%) and APAC (with Japan standing as Slack's second-largest market).",
+      "motivation": "Eliminating fragmented email chains and context-switching across SaaS tools through a searchable, synchronous-plus-asynchronous workflow hub.",
+      "ageDistribution": "Primary users are 24-52 knowledge workers spanning engineering, product, sales, marketing, and corporate IT operations.",
+      "retentionBenchmark": "90%+ gross revenue retention (GRR) among enterprise logos; conversion inflection triggers when a team surpasses the 90-day search/history archive threshold."
+    },
+    "personas": [
+      {
+        "name": "Elena (34, San Francisco) - 'The Cross-Functional Product Lead'",
+        "archetype": "High-Velocity Tech IC / Team Lead",
+        "goal": "Consolidate engineering commits, customer bug triage, and design reviews into transparent, actionable team streams.",
+        "painPoint": "Information fragmentation across Jira, Figma, and email threads, creating alignment blind spots and uncoordinated blockers.",
+        "jtbd": "When an urgent product regression strikes, I want to pull cross-functional partners and bot telemetry into one dedicated channel so we can resolve the incident and record the RCA without synchronous meeting bloat.",
+        "behavior": "Active in app 8+ hours a day; manages 15+ public channels, runs customized GitHub/Datadog webhooks, and relies on message search as institutional memory."
+      },
+      {
+        "name": "Marcus (48, New York) - 'The Enterprise IT & Security Architect'",
+        "archetype": "VP of Enterprise Infrastructure",
+        "goal": "Enforce data compliance, governance, and identity control across 20,000 corporate seats while eliminating shadow IT chat apps.",
+        "painPoint": "Regulatory liability from unmonitored external collaboration and data leakage across uncontrolled messaging tools.",
+        "jtbd": "When provisioning corporate communications at scale, I want centralized SCIM provisioning, Enterprise Key Management (EKM), and DLP policy enforcement so knowledge workers can collaborate without compromising corporate IP.",
+        "behavior": "Administers via Enterprise Grid dashboard; audits external Slack Connect permissions, provisions SSO/SAML, and monitors retention exports bi-weekly."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "Slack Connect as a Bilateral B2B Moat",
+        "insight": "Unlike Microsoft Teams, which historically relied on clunky guest access and tenant switching, Slack Connect federates independent company workspaces into native shared channels. This turns every enterprise customer into a sales vector: inviting an agency, vendor, or client into a Slack Connect channel forces the counterparty onto a paid Slack tier to maintain data governance, transforming intra-company messaging into an inter-company viral distribution engine."
+      },
+      {
+        "title": "The Search & Retention Ceiling as a Psychological Paywall",
+        "insight": "Slack's transition from a 10,000-message limit to a 90-day retention window on free tiers brilliantly targets loss aversion rather than feature gates. Free workspaces use Slack until their operational history becomes load-bearing; once crucial product specs, links, and operational decisions age past 90 days, the conversion to paid tiers is driven by panic over amnesia rather than IT mandates."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "The Ambient Synthesis & Autonomous Context Graph: Transition Slack from a reactive, high-friction notification firehose to an agentic knowledge graph. Embed native background LLM agents into channels to automatically generate diff-based rolling summaries of unread threads, auto-populate living channel canvases with resolved decisions, and intelligently intercept incoming questions by surfacing verified past resolutions before a human has to type.",
+      "tradeoffs": "Erodes raw time-in-app engagement metrics; risks severe enterprise fallout if hallucinations introduce inaccurate compliance/legal conclusions; heavy inference costs add compute overhead that challenges margins without a dedicated add-on pricing tier."
+    },
+    "interviewCheatSheet": "Slack monetizes via per-seat tiered SaaS driven by bottom-up PLG that converts into multi-million-dollar Enterprise Grid deals via Salesforce distribution. Its true defensibility is not messaging UX, but the double-sided network effect of Slack Connect paired with an ecosystem of 2,600+ deep app integrations that cement it as the central notification runtime for knowledge work. When evaluating Slack against Microsoft Teams, focus on developer velocity, third-party ecosystem stickiness, and cross-enterprise federation over bundled pricing."
+  },
+
+  // ========================================================
   // DAY 26 (2026-12-28): PLAID
   // ========================================================
   {
