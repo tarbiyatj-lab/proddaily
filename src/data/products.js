@@ -23,6 +23,82 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 28 (2026-12-30): ELASTICSEARCH
+  // ========================================================
+  {
+    "id": "elastic_search",
+    "week": 6,
+    "day": 28,
+    "releaseDate": "2026-12-30",
+    "name": "Elasticsearch",
+    "category": "Search and Analytics",
+    "badgeColor": "bg-rose-100 text-rose-800 border-rose-300",
+    "iconColor": "text-rose-600",
+    "tagline": "Elasticsearch turns unstructured machine data into instant, scalable search and operational intelligence.",
+    "heroMetric": "Used by over 50% of the Fortune 500 with hundreds of millions of downloads worldwide.",
+    "whatIsTheProduct": {
+      "summary": "Elasticsearch is a distributed, RESTful search and analytics engine built on Apache Lucene, designed for horizontal scalability and real-time data retrieval. It powers everything from enterprise log analytics and application search to security information and event management (SIEM).",
+      "coreSurfaces": [
+        {
+          "name": "RESTful JSON APIs",
+          "detail": "Developer-first ingestion and query interface supporting dynamic mapping and indexing."
+        },
+        {
+          "name": "Kibana Dashboarding",
+          "detail": "Visual UI layer for exploring data, building operational dashboards, and managing cluster health."
+        },
+        {
+          "name": "Beats and Logstash",
+          "detail": "Lightweight data shippers and server-side processing pipelines for ingesting logs and metrics."
+        },
+        {
+          "name": "Elastic Cloud",
+          "detail": "Managed SaaS offering across AWS, Azure, and GCP abstracting cluster operations."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Global enterprise footprint spanning North America, Europe, and APAC.",
+      "motivation": "Instantly parse terabytes of logs, metrics, and search queries without query latency degradation.",
+      "ageDistribution": "Software engineers, DevOps teams, SREs, and Security analysts aged 25-50.",
+      "retentionBenchmark": "High net retention rate (NRR) driven by explosive data volume growth per customer."
+    },
+    "personas": [
+      {
+        "name": "Alex (32, Seattle) - 'The Infrastructure Guardian'",
+        "archetype": "Senior SRE",
+        "goal": "Maintain 99.99% uptime and diagnose production incidents in minutes.",
+        "painPoint": "Drowning in fragmented log files across hundreds of microservices during an outage.",
+        "jtbd": "When a production service crashes, I want to instantly query unified logs across my entire cluster so I can find the root cause before SLAs are breached.",
+        "behavior": "Daily usage of Kibana dashboards during triage; heavy CLI and API interaction for alerts."
+      },
+      {
+        "name": "Priya (28, London) - 'The Feature Builder'",
+        "archetype": "Lead Full-Stack Engineer",
+        "goal": "Deliver sub-millisecond, typo-tolerant product search for millions of e-commerce items.",
+        "painPoint": "Relational databases crawl when performing complex fuzzy text searches and facet aggregations.",
+        "jtbd": "When users search our catalog, I want lightning-fast, relevant results with zero configuration overhead so conversion rates stay high.",
+        "behavior": "Weekly indexing updates, tuning relevance scoring algorithms, and optimizing query DSL."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "Open Source Open-Core Dynamic",
+        "insight": "Elastic brilliantly leveraged open-source adoption to drive developer bottom-up awareness before converting them into lucrative top-down enterprise contracts."
+      },
+      {
+        "title": "Volume-Based Consumption Moat",
+        "insight": "Unlike seat-based pricing models that penalize growth, Elastic monetizes the exponential explosion of machine and log data, aligning revenue directly with customer scale."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "Introduce an autonomous, LLM-native query agent that replaces complex Query DSL with natural language intent translation and automated root-cause synthesis.",
+      "tradeoffs": "Massive token and compute cost overhead, plus potential hallucination risks in high-stakes security and incident triage workflows."
+    },
+    "interviewCheatSheet": "Elasticsearch dominates the log analytics and search market through a developer-first open-core model that scales monetization alongside explosive data growth. Its defensibility lies in deep integration with infrastructure ecosystems and the high cost of migrating petabyte-scale indices."
+  },
+
+  // ========================================================
   // DAY 27 (2026-12-29): SLACK
   // ========================================================
   {
