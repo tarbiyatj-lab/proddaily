@@ -23,6 +23,82 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 29 (2026-12-31): WHATSAPP
+  // ========================================================
+  {
+    "id": "whatsapp",
+    "week": 6,
+    "day": 29,
+    "releaseDate": "2026-12-31",
+    "name": "WhatsApp",
+    "category": "Global Messaging & Business Rails",
+    "badgeColor": "bg-indigo-100 text-indigo-800 border-indigo-300",
+    "iconColor": "text-indigo-600",
+    "tagline": "The ubiquitous global utility layer for end-to-end encrypted personal communication and conversational business infrastructure.",
+    "heroMetric": "2.78B+ MAUs, 100B+ daily messages, and $10B+ revenue run-rate trajectory driven by Click-to-WhatsApp ads and Business APIs.",
+    "whatIsTheProduct": {
+      "summary": "WhatsApp is a cross-platform messaging and VoIP service that operates as default communication infrastructure across emerging and European markets. It combines zero-friction phone-number onboarding withSignal protocol end-to-end encryption, expanding into B2C commercial channels via Meta's Business Platform.",
+      "coreSurfaces": [
+        {
+          "name": "1:1 & Group Messaging",
+          "detail": "End-to-end encrypted voice, video, text, and media sharing optimized for low-bandwidth cellular environments."
+        },
+        {
+          "name": "Updates (Status & Channels)",
+          "detail": "Ephemeral 24-hour status stories alongside one-to-many public broadcast channels for creators and enterprises."
+        },
+        {
+          "name": "WhatsApp Business App",
+          "detail": "Standalone SMB interface providing localized catalogs, automated greetings, quick replies, and customer labeling."
+        },
+        {
+          "name": "WhatsApp Business Platform (Cloud API)",
+          "detail": "Enterprise programmatic APIs for high-volume transactional alerts, customer support workflows, and Click-to-WhatsApp ad funnels."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Dominant market leader in India (500M+ users), LATAM (Brazil, Mexico), Western Europe, and MEA; growing adoption in North America.",
+      "motivation": "Zero-friction communication, cross-platform media delivery, and direct B2C commerce interactions without installing brand-specific apps.",
+      "ageDistribution": "Ubiquitous across 18-65+ demographics globally, serving as primary OS layer for digital-first emerging market users.",
+      "retentionBenchmark": "DAU/MAU ratio exceeding 75% in key international markets with near-zero voluntary churn due to social graph lock-in."
+    },
+    "personas": [
+      {
+        "name": "Aarav (28, Mumbai) - 'The Power Communicator'",
+        "archetype": "Mobile-First Consumer & Freelancer",
+        "goal": "Coordinate personal life and business transactions seamlessly inside a single high-speed chat interface.",
+        "painPoint": "SMS spam, fragmented communication channels, and unreliable cellular connections during calls.",
+        "jtbd": "'When I need to contact anyone immediately, I use WhatsApp because their phone number guarantees instant reach without platform friction.'",
+        "behavior": "Opens app 60+ times daily, manages 20+ active groups, and uses voice notes as primary communication medium."
+      },
+      {
+        "name": "Camila (35, São Paulo) - 'The E-Commerce SMB Owner'",
+        "archetype": "Direct-to-Consumer Merchant",
+        "goal": "Convert Instagram traffic directly into completed sales chats and instant local payment collections.",
+        "painPoint": "High shopping cart abandonment rates on standard mobile web stores and high transactional SMS costs.",
+        "jtbd": "'When I run digital ad campaigns, I want leads routed directly into a chat thread so my sales team can convert them instantly.'",
+        "behavior": "Manages WhatsApp Business Web multi-agent portal continuous shift, handling 150+ inbound customer inquiries daily."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "Click-to-WhatsApp Monetization Engine",
+        "insight": "Instead of diluting user experience with display ads inside private chats, Meta uses WhatsApp as the highest-converting landing page for Facebook and Instagram ads, generating high ARPU via paid business messaging threads."
+      },
+      {
+        "title": "Low-Bandwidth Socket Architecture Moat",
+        "insight": "Custom network protocol optimizations and aggressive media compression allow WhatsApp to function reliably on spotty 2G/3G networks, establishing a structural distribution advantage over heavy messaging apps in developing nations."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "WhatsApp Embedded Mini-App Platform (WASM Runtime): Launch a lightweight WebAssembly mini-program framework within chat windows, enabling users to complete end-to-end ridesharing, banking, and ticketing without leaving the conversation thread.",
+      "tradeoffs": "Threatens the core fast-and-light product ethos, increases binary size, and creates security overhead alongside potential app store ecosystem disputes with Apple and Google."
+    },
+    "interviewCheatSheet": "WhatsApp is Meta's global engagement anchor, monetized indirectly through Click-to-Message ad funnels and directly via utility-based Business APIs. Its primary moat is phone-number identity paired with hyper-dense regional network effects. The core strategic opportunity is executing a WeChat-style commerce transformation in LATAM and India while preserving its privacy-first value proposition."
+  },
+
+  // ========================================================
   // DAY 28 (2026-12-30): ELASTICSEARCH
   // ========================================================
   {
