@@ -23,6 +23,82 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 30 (2027-01-01): BOOKING.COM
+  // ========================================================
+  {
+    "id": "booking_com",
+    "week": 6,
+    "day": 30,
+    "releaseDate": "2027-01-01",
+    "name": "Booking.com",
+    "category": "Global Travel & OTA Marketplace",
+    "badgeColor": "bg-purple-100 text-purple-800 border-purple-300",
+    "iconColor": "text-purple-600",
+    "tagline": "The world's highest-converting two-sided travel marketplace, powered by relentless multivariate experimentation and unmatched global supply density.",
+    "heroMetric": "1+ billion room nights booked annually across 28M+ listings, generating $21B+ in annual revenue with industry-leading >30% EBITDA margins.",
+    "whatIsTheProduct": {
+      "summary": "Booking.com is an online travel agency (OTA) aggregating accommodations, flights, ground transit, and attractions into a unified multi-vertical booking engine. Historically built on an agency merchant model with 'pay-at-property' options, it now orchestrates a global cross-vertical travel graph backed by one of the tech industry's most sophisticated continuous-testing experimentation infrastructures.",
+      "coreSurfaces": [
+        {
+          "name": "Dynamic Search & Ranking Engine",
+          "detail": "Algorithmic feed optimizing search results by balancing real-time intent, cancellation risk, historic conversion, and partner commission bids via machine-learned rankers."
+        },
+        {
+          "name": "Property Detail Page (PDP) Conversion Engine",
+          "detail": "A hyper-optimized conversion surface combining urgency nudges ('Only 1 room left'), social proof ('Booked 14 times today'), room-rate matrix selectors, and micro-amenity filters."
+        },
+        {
+          "name": "Genius Loyalty & Personalization Platform",
+          "detail": "Multi-tiered retention engine providing dynamic discounts (10-20%), free breakfasts, and priority upgrades co-funded by supply partners in exchange for ranked distribution boosts."
+        },
+        {
+          "name": "Extranet & Partner Hub",
+          "detail": "B2B SaaS portal for hoteliers and short-term rental hosts to manage dynamic inventory, rate parity, local visibility boosters, and automated guest messaging."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Global footprint with primary dominance in Europe (50%+ market share), rapid expansion across North America and APAC, operating in 43+ languages across 220+ countries.",
+      "motivation": "Low-friction, risk-free booking assurance characterized by free cancellation, transparent pricing, and instant confirmation across diverse lodging tiers.",
+      "ageDistribution": "Broad mass-market adoption: 25-54 demographic representing 65%+ of booking volume across leisure travelers, solo digital nomads, and budget-conscious SMB corporate bookers.",
+      "retentionBenchmark": "High direct-traffic flywheel: ~50% of bookings originate from mobile app/direct channels, insulating the business from Google metasearch acquisition tax."
+    },
+    "personas": [
+      {
+        "name": "Elena (34, Madrid) - 'The Spontaneous City Hopper'",
+        "archetype": "Leisure Deal Seeker",
+        "goal": "Secure flexible, central accommodations within minutes without financial commitment upfront.",
+        "painPoint": "Rigid cancellation policies and hidden checkout fees on alternative platforms like Airbnb.",
+        "jtbd": "When I plan a last-minute weekend getaway, I want to reserve a vetted hotel with zero prepayment and free cancellation, so I keep my travel options open without financial stress.",
+        "behavior": "Browses the mobile app 2-3 times a month; checks Genius discounts and filters strictly for 8.5+ review scores and free cancellation."
+      },
+      {
+        "name": "Markus (46, Munich) - 'The Independent Boutique Hotelier'",
+        "archetype": "Supply-Side Partner",
+        "goal": "Maximize room occupancy during off-peak periods while minimizing empty night loss.",
+        "painPoint": "High fixed operational costs and inability to drive direct international inbound traffic cost-effectively.",
+        "jtbd": "When international booking windows open, I want to trade marginal margin for high-intent traffic surges, so that my fixed room capacity yields maximum RevPAR.",
+        "behavior": "Daily Extranet logins to adjust rate tiers, activate Genius promotions for target regions, and respond to incoming guest requests."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "Supply-Subsidized Loyalty Architecture (Genius)",
+        "insight": "Unlike traditional airline loyalty programs backed by complex balance-sheet liability points, Genius shifts the discount burden onto supply partners. Hoteliers willingly absorb 10-20% discounts to jump into top-tier algorithm placements, converting partner margin into Booking's structural retention moat."
+      },
+      {
+        "title": "The FinTech/Payments Platform Pivot",
+        "insight": "Booking shifted from a pure Agency model (pay-at-property with deferred cash flow) to Merchant of Record ('Booking.com Payments'). This unlocks gross margin expansion, localized alternate payment methods (e.g., iDeal, Pix, Klarna), and cross-currency FX capture, powering the Connected Trip vision."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "The Context-Aware 'Autonomous Trip Orchestrator': Move beyond transactional cross-selling of disparate flights and hotels into a real-time reactive itinerary agent. If an incoming flight is delayed by two hours, the agent automatically shifts airport transfer bookings, pushes late check-in notice to the hotel, and shifts restaurant reservations seamlessly without customer intervention.",
+      "tradeoffs": "Requires deep synchronous API integrations across fragmented legacy ground transit and airline GDS systems; carries high liability risk if an automated change misfires on non-refundable itinerary legs."
+    },
+    "interviewCheatSheet": "Booking.com's structural moat is built on unmatched localized supply density and an elite conversion optimization engine that outbids competitors on Google CAC. By transitioning from a pure agency aggregator to a merchant-of-record 'Connected Trip' ecosystem, it is effectively driving organic app retention via Genius, insulating its 30%+ EBITDA margin from Big Tech intermediation."
+  },
+
+  // ========================================================
   // DAY 29 (2026-12-31): WHATSAPP
   // ========================================================
   {
