@@ -23,6 +23,82 @@ export function getCurriculumDay() {
 
 export const ALL_CURRICULUM_PRODUCTS = [
   // ========================================================
+  // DAY 31 (2027-01-02): VERCEL
+  // ========================================================
+  {
+    "id": "vercel",
+    "week": 7,
+    "day": 31,
+    "releaseDate": "2027-01-02",
+    "name": "Vercel",
+    "category": "Frontend Cloud & Developer DX",
+    "badgeColor": "bg-blue-100 text-blue-800 border-blue-300",
+    "iconColor": "text-blue-600",
+    "tagline": "The end-to-end frontend cloud turning developer git-pushes into globally distributed, zero-config production workloads.",
+    "heroMetric": "$100M+ ARR, 1M+ active monthly developers, powering Next.js with ~50%+ market share across modern enterprise web frameworks.",
+    "whatIsTheProduct": {
+      "summary": "Vercel is a managed developer cloud platform optimized for modern frontend frameworks (Next.js, Svelte, Nuxt) and edge computing. It abstracts cloud infrastructure primitives behind git-native CI/CD, dynamic serverless execution, and instant preview deployments.",
+      "coreSurfaces": [
+        {
+          "name": "Git-Integrated Build Pipeline & Preview Deployments",
+          "detail": "Automated branch builds on every git push generating immutable, unique preview URLs with live collaborative visual commenting."
+        },
+        {
+          "name": "Edge Network & Serverless Runtime",
+          "detail": "Multi-region serverless function execution, dynamic Edge Middleware routing, and global smart caching (ISR and App Router caching layers)."
+        },
+        {
+          "name": "Vercel v0 & Generative UI Engine",
+          "detail": "Natural language to shadcn/ui and React component generation, integrating real-time code synthesis directly into repository workflows."
+        },
+        {
+          "name": "Observability & Performance Suites",
+          "detail": "Real User Monitoring (RUM) tracking Core Web Vitals at the route and component level without client-side script bloat."
+        }
+      ]
+    },
+    "demographics": {
+      "geography": "Global footprint; dominant in North America (45%) and Western Europe (30%), with hyper-growth in APAC tech hubs.",
+      "motivation": "Eliminate DevOps overhead and CI/CD maintenance while optimizing Core Web Vitals for SEO, conversion, and global performance.",
+      "ageDistribution": "Primary users: 22-38 y/o software engineers; Primary buyers: 32-48 y/o VPs of Engineering and CTOs.",
+      "retentionBenchmark": "~130%+ Enterprise Net Revenue Retention (NRR) driven by team seat expansions, Edge compute consumption, and bandwidth tier upgrades."
+    },
+    "personas": [
+      {
+        "name": "Alex (28, San Francisco) - 'The Modern Full-Stack Lead'",
+        "archetype": "Senior Frontend/Fullstack Engineer",
+        "goal": "Deploy customer-facing Next.js applications seamlessly without managing Kubernetes pods or Terraform manifests.",
+        "painPoint": "Complex AWS IAM configurations, brittle Jenkins pipelines, and staging environments falling out of sync with production.",
+        "jtbd": "'When I push a PR, I want an instant isolated staging URL so PMs and designers can review visual changes without me touching server configs.'",
+        "behavior": "Pushes 15-20 commits weekly, creates 4-6 pull requests, inspects Vercel build logs and Speed Insights daily."
+      },
+      {
+        "name": "Elena (41, New York) - 'The Velocity-Obsessed VP of Eng'",
+        "archetype": "Engineering Leader / Executive Buyer",
+        "goal": "Maximize team shipping cadence while preserving SOC2 compliance, 99.99% uptime, and predictable cloud infrastructure spend.",
+        "painPoint": "High engineering overhead spent triaging frontend deployment failures and caching bugs on legacy AWS infra.",
+        "jtbd": "'When scaling our digital product surface, I want engineering velocity to stay high without hiring dedicated infra engineers just to run frontend web tiers.'",
+        "behavior": "Reviews weekly team seat allocation, monthly bandwidth/compute overage invoices, and enterprise security audits quarterly."
+      }
+    ],
+    "nuances": [
+      {
+        "title": "Open-Source Hegemony as a Bottom-Up Funnel",
+        "insight": "By maintaining Next.js and funding key open-source tooling, Vercel shapes web standards. Features like Server Actions and Partial Prerendering are structurally optimized to run smoothest on Vercel's proprietary edge primitive, turning framework adoption into an automatic enterprise cloud monetization funnel."
+      },
+      {
+        "title": "The Margin Arbitrage vs. Hyperscaler Re-Platforming Risk",
+        "insight": "Vercel wraps hyperscalers (primarily AWS Lambda/S3) with an elite DX layer, commanding substantial cloud markups. When scale-ups reach massive scale ($50k+/mo cloud spend), the financial incentive to re-platform to raw AWS or Cloudflare Workers creates churn risk, forcing Vercel to entangle workflows via preview comments, access governance, and v0 AI generation rather than pure hosting."
+      }
+    ],
+    "critiqueAnd10x": {
+      "proposal": "Autonomous Full-Stack Production Self-Healing: Integrate LLM agents into the deployment pipeline that intercept runtime exceptions and hydration errors in staging/canary, autonomously generating, testing, and opening remediated pull requests before alerting on-call engineers.",
+      "tradeoffs": "Risk of unexpected side-effects or regressions from automated code alterations; enterprise distrust around autonomous code modifications running on mission-critical paths; compute cost overhead on CI/CD build runners."
+    },
+    "interviewCheatSheet": "Vercel monetizes developer velocity through an open-core flywheel, leveraging Next.js dominance to capture high-margin compute and bandwidth markups over underlying hyperscalers. Their primary moat lies in collaborative workflow lock-in (preview deployments, zero-config CI/CD, v0 generative UI) rather than pure infrastructure switching costs. The existential PM challenge is managing enterprise churn driven by egress/compute markups as hypergrowth customers scale."
+  },
+
+  // ========================================================
   // DAY 30 (2027-01-01): BOOKING.COM
   // ========================================================
   {
